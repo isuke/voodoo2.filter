@@ -70,9 +70,9 @@ Rareness ごとに以下の見た目を設定する。
 | Rareness   | FontSize | BackgroundColor               | MinimapIcon Size | MinimapIcon Color  | MinimapIcon Shape  | PlayEffect                | Sound |
 |------------|----------|-------------------------------|------------------|--------------------|--------------------|---------------------------|-------|
 | Sublime    | `45`     | `Var("Sublime BG Color")`     | `Large`          | そのセクションの色 | そのセクションの形 | そのセクションの色        | `PlayAlertSoundPositional 1 300` (Currency のみ `CustomAlertSoundOptional`) |
-| Lofty      | `40`     | `Var("Lofty BG Color")`       | `Medium`         | そのセクションの色 | そのセクションの形 | そのセクションの色        | `PlayAlertSoundPositional 6 300` (Currency のみ `CustomAlertSoundOptional`) |
-| Precious   | `32`     | `Var("Precious BG Color")`    | `Small`          | そのセクションの色 | そのセクションの形 | そのセクションの色        | なし                             (Currency のみ `CustomAlertSoundOptional`) |
-| Trivial    | `32`     | `Var("Trivial BG Color") 240` | `Small`          | そのセクションの色 | そのセクションの形 | そのセクションの色 `Temp` | なし |
+| Lofty      | `42`     | `Var("Lofty BG Color")`       | `Medium`         | そのセクションの色 | そのセクションの形 | そのセクションの色        | `PlayAlertSoundPositional 6 300` (Currency のみ `CustomAlertSoundOptional`) |
+| Precious   | `38`     | `Var("Precious BG Color")`    | `Small`          | そのセクションの色 | そのセクションの形 | そのセクションの色        | なし                             (Currency のみ `CustomAlertSoundOptional`) |
+| Trivial    | `36`     | `Var("Trivial BG Color") 240` | `Small`          | そのセクションの色 | そのセクションの形 | そのセクションの色 `Temp` | なし |
 | Cheap      | `32`     | `Var("Cheap BG Color") 200`   | なし             | なし               | なし               | なし                      | デフォルト |
 
 セクションごとの値は以下。
@@ -187,7 +187,7 @@ MinimapIcon Shape は共通して `UpsideDownHouse` を用いる。
 
 | Rarity  | Text Color                 | FontSize | MinimapIcon       | PlayEffect    |
 |---------|----------------------------|----------|-------------------|---------------|
-| Rare    | `Var("Rare Item Color")`   | `32`     | なし              | なし          |
+| Rare    | `Var("Rare Item Color")`   | `36`     | なし              | なし          |
 | Magic   | `Var("Magic Item Color")`  | `32`     | なし              | なし          |
 | Normal  | `Var("Normal Item Color")` | `32`     | なし              | なし          |
 
@@ -199,7 +199,7 @@ Rare は Base Tier ごとに見た目を上書きする。Base Tier は NeverSin
 
 | Base Tier | NeverSink の段階                       | FontSize                   | MinimapIcon    | PlayEffect    |
 |-----------|----------------------------------------|----------------------------|----------------|---------------|
-| T1        | Jewellery T1 / Gear T1                 | `40`                       | `Medium Yellow`| `Yellow`      |
+| T1        | Jewellery T1 / Gear T1                 | `42`                       | `Medium Yellow`| `Yellow`      |
 | T2        | Jewellery T2 / Gear T2                 | デフォルト（上書きしない） | `Small Yellow` | `Yellow Temp` |
 | T3        | Jewellery T3・T4 / Gear T3・T4         | デフォルト（上書きしない） | なし           | なし          |
 | それ以外  | —                                      | デフォルト（上書きしない） | なし           | なし          |
@@ -218,8 +218,8 @@ AreaLevel 65 未満では、Rare はすべて表示し、Magic・Normal は Jewe
 
 | Unidentified Item Tier | FontSize                   | Text Color / Border Color  | MinimapIcon     | PlayEffect   |
 |------------------------|----------------------------|----------------------------|-----------------|--------------|
-| 4〜                    | `40`                       | `Var("Tier4 Color")`       | `Large Red`     | `Red`        |
-| 3                      | `32`                       | `Var("Tier3 Color")`       | `Medium Yellow` | `Yellow`     |
+| 4〜                    | `42`                       | `Var("Tier4 Color")`       | `Large Red`     | `Red`        |
+| 3                      | `40`                       | `Var("Tier3 Color")`       | `Medium Yellow` | `Yellow`     |
 | 2                      | デフォルト（上書きしない） | デフォルト（上書きしない） | `Small White`   | `White Temp` |
 | 1                      | デフォルト（上書きしない） | デフォルト（上書きしない） | なし            | なし         |
 
