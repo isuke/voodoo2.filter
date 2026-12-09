@@ -199,9 +199,9 @@ Rare は Base Tier ごとに見た目を上書きする。Base Tier は NeverSin
 
 | Base Tier | NeverSink の段階                       | FontSize                   | MinimapIcon    | PlayEffect    |
 |-----------|----------------------------------------|----------------------------|----------------|---------------|
-| T1        | Jewellery T1 / Gear T1                 | `42`                       | `Medium Yellow`| `Yellow`      |
-| T2        | Jewellery T2 / Gear T2                 | デフォルト（上書きしない） | `Small Yellow` | `Yellow Temp` |
-| T3        | Jewellery T3・T4 / Gear T3・T4         | デフォルト（上書きしない） | なし           | なし          |
+| Very Good | Jewellery T1 / Gear T1                 | `42`                       | `Medium Yellow`| `Yellow`      |
+| Good      | Jewellery T2 / Gear T2                 | デフォルト（上書きしない） | `Small Yellow` | `Yellow Temp` |
+| Decent    | Jewellery T3・T4 / Gear T3・T4         | デフォルト（上書きしない） | なし           | なし          |
 | それ以外  | —                                      | デフォルト（上書きしない） | なし           | なし          |
 
 エンドゲーム(AreaLevel 65 以上)では、Base Tier「それ以外」の Rare と、Magic・Normal を `Hide` にする。
