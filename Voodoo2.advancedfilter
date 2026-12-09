@@ -4,19 +4,21 @@
 Show "Gold"
     BaseType == "Gold"
     SetTextColor Var("Gold Color")
-    SetBorderColor Var("Gold Color")
 
     Fork "Stack Size"
         Show "Stock 5"
             StackSize >= 5000
             SetFontSize 45
+            SetBorderColor Var("Gold Color")
             MinimapIcon Large Yellow Circle
         Show "Stock 4"
             StackSize >= 2000
             SetFontSize 40
+            SetBorderColor Var("Gold Color")
             MinimapIcon Medium Yellow Circle
         Show "Stock 3"
             StackSize >= 1000
+            SetBorderColor Var("Gold Color")
             SetFontSize 32
         Show "Stock 2"
             StackSize >= 100
@@ -1370,6 +1372,15 @@ Show "Waystone"
 ################################################################################
 # Trial of the Sekhemas                                                        #
 ################################################################################
+Show "Djinn Barya"
+    BaseType "Djinn Barya"
+    SetTextColor Var("Trial Color")
+    SetBorderColor Var("Trial Color")
+    SetFontSize 32
+    SetBackgroundColor Var("Precious BG Color")
+    MinimapIcon Small Brown Cross
+    PlayEffect Brown
+
 Show "Gold Key, Silver Key, Bronze Key"
     BaseType "Gold Key" "Silver Key" "Bronze Key"
     SetTextColor Var("Trial Color")
@@ -1390,6 +1401,15 @@ Show "Relic"
 ################################################################################
 # The Trial of Chaos                                                           #
 ################################################################################
+Show "Inscribed Ultimatum"
+    BaseType "Inscribed Ultimatum"
+    SetTextColor Var("Trial Color")
+    SetBorderColor Var("Trial Color")
+    SetFontSize 32
+    SetBackgroundColor Var("Precious BG Color")
+    MinimapIcon Small Brown Cross
+    PlayEffect Brown
+
 Show "Soul Core"
     BaseType == "Raven-Touched Shard" "Atziri's Soul Core of Devotion" "Guatelitzi's Thesis" "Jiquani's Thesis" "Citaqualotl's Thesis" "Atziri's Soul Core of Vitality" "Opiloti's Soul Core of Assault" "Xopec's Soul Core of Power" "Quipolatl's Thesis" "Jiquani's Soul Core of Rippling" "Jiquani's Soul Core of Munitions" "Atziri's Soul Core of Alacrity" "Jiquani's Soul Core of Malediction" "Jiquani's Soul Core of Severing" "Jiquani's Soul Core of Thundering" "Atziri's Soul Core of Inoculation" "Jiquani's Soul Core of Quaking" "Tacati's Soul Core of Affliction" "Soul Core of Cholotl" "Guatelitzi's Soul Core of Endurance" "Jiquani's Soul Core of Radiance" "Soul Core of Zantipi" "Zalatl's Soul Core of Insulation" "Jiquani's Soul Core of Squalls" "Soul Core of Azcapa" "Soul Core of Ticaba" "Jiquani's Soul Core of Rallying" "Quipolatl's Soul Core of Flow" "Soul Core of Quipolatl" "Atmohua's Soul Core of Retreat" "Estazunti's Soul Core of Convalescence" "Soul Core of Atmohua" "Tzamoto's Soul Core of Ferocity" "Xipocado's Soul Core of Dominion" "Hayoxi's Soul Core of Heatproofing" "Soul Core of Zalatl" "Topotante's Soul Core of Dampening" "Soul Core of Jiquani" "Soul Core of Tzamoto" "Soul Core of Citaqualotl" "Cholotl's Soul Core of War" "Citaqualotl's Soul Core of Foulness" "Jiquani's Soul Core of Abundance" "Soul Core of Opiloti" "Soul Core of Puhuarte" "Soul Core of Topotante" "Uromoti's Soul Core of Attenuation" "Jiquani's Soul Core of Targeting" "Soul Core of Tacati"
     SetTextColor Var("Trial Color")
@@ -1480,14 +1500,14 @@ Show "Currency"
             MinimapIcon Small Grey Circle
             PlayEffect Grey Temp
         Show "Cheap Stack"
-            BaseType == "Orb of Transmutation" "Scroll of Wisdom"
+            BaseType == "Orb of Transmutation" "Scroll of Wisdom" "Artificer's Shard" "Chance Shard" "Regal Shard" "Transmutation Shard"
             StackSize >= 10
             SetFontSize 32
             SetBackgroundColor Var("Trivial BG Color") 240
             MinimapIcon Small Grey Circle
             PlayEffect Grey Temp
         Unset "Cheap"
-            BaseType == "Orb of Transmutation" "Scroll of Wisdom"
+            BaseType == "Orb of Transmutation" "Scroll of Wisdom" "Artificer's Shard" "Chance Shard" "Regal Shard" "Transmutation Shard"
 
             Fork "AreaLevel"
                 Hide "Very High"
