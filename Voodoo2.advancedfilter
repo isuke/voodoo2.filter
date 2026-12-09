@@ -1,0 +1,1530 @@
+################################################################################
+# Gold                                                                         #
+################################################################################
+Show "Gold"
+    BaseType == "Gold"
+    SetTextColor Var("Gold Color")
+    SetBorderColor Var("Gold Color")
+
+    Fork "Stack Size"
+        Show "Stock 5"
+            StackSize >= 5000
+            SetFontSize 45
+            MinimapIcon Large Yellow Circle
+        Show "Stock 4"
+            StackSize >= 2000
+            SetFontSize 40
+            MinimapIcon Medium Yellow Circle
+        Show "Stock 3"
+            StackSize >= 1000
+            SetFontSize 32
+        Show "Stock 2"
+            StackSize >= 100
+            SetFontSize 32
+        Show "Stock 1"
+            StackSize < 100
+            SetFontSize 22
+
+################################################################################
+# Fragment                                                                     #
+################################################################################
+Show "Reliquary Key"
+    BaseType "Reliquary Key"
+    SetTextColor Var("Fragment Color")
+    SetBorderColor Var("Fragment Color")
+    SetFontSize 45
+    SetBackgroundColor Var("Sublime BG Color")
+    MinimapIcon Large Brown Star
+    PlayEffect Brown
+    PlayAlertSoundPositional 1 300
+
+Show "Key"
+    BaseType "Kulemak's Invitation" "Origin Core" "Origin Cradle" "Origin Spark"
+    SetTextColor Var("Fragment Color")
+    SetBorderColor Var("Fragment Color")
+    SetFontSize 45
+    SetBackgroundColor Var("Sublime BG Color")
+    MinimapIcon Large Brown Star
+    PlayEffect Brown
+    PlayAlertSoundPositional 1 300
+
+Show "Fragment"
+    BaseType "Ancient Crisis Fragment" "Faded Crisis Fragment" "Weathered Crisis Fragment"
+    SetTextColor Var("Fragment Color")
+    SetBorderColor Var("Fragment Color")
+
+    Fork "Rareness"
+        Show "Sublime"
+            BaseType "Faded Crisis Fragment"
+            SetFontSize 45
+            SetBackgroundColor Var("Sublime BG Color")
+            MinimapIcon Large Brown Star
+            PlayEffect Brown
+            PlayAlertSoundPositional 1 300
+        Show "Lofty"
+            BaseType "Ancient Crisis Fragment" "Weathered Crisis Fragment"
+            SetFontSize 40
+            SetBackgroundColor Var("Lofty BG Color")
+            MinimapIcon Medium Brown Star
+            PlayEffect Brown
+            PlayAlertSoundPositional 6 300
+
+Show "Fate"
+    BaseType "Cowardly Fate" "Deadly Fate" "Victorious Fate"
+    SetTextColor Var("Fragment Color")
+    SetBorderColor Var("Fragment Color")
+    SetFontSize 45
+    SetBackgroundColor Var("Sublime BG Color")
+    MinimapIcon Large Brown Star
+    PlayEffect Brown
+    PlayAlertSoundPositional 1 300
+
+Show "League Key"
+    BaseType "Breachlord Sac" "The Triskelion Reforged" "Raven's Reflection" "Call of the Shadows"
+    SetTextColor Var("Fragment Color")
+    SetBorderColor Var("Fragment Color")
+
+    Fork "Rareness"
+        Show "Sublime"
+            BaseType "Breachlord Sac" "The Triskelion Reforged"
+            SetFontSize 45
+            SetBackgroundColor Var("Sublime BG Color")
+            MinimapIcon Large Brown Star
+            PlayEffect Brown
+            PlayAlertSoundPositional 1 300
+        Show "Trivial"
+            BaseType "Raven's Reflection" "Call of the Shadows"
+            SetFontSize 32
+            SetBackgroundColor Var("Trivial BG Color") 240
+            MinimapIcon Small Brown Star
+            PlayEffect Brown Temp
+
+################################################################################
+# Omen                                                                         #
+################################################################################
+Show "Omen"
+    BaseType == "Omen of Sinistral Annulment" "Omen of Sinistral Erasure" "Omen of Dextral Annulment" "Omen of Dextral Erasure" "Omen of Whittling" "Omen of Light" "Omen of Chance" "Omen of Sanctification" "Head of the King" "Omen of the Hunt" "Omen of the Blessed" "Omen of Secret Compartments" "Omen of Chaotic Effectiveness" "Sacred Bloom" "Omen of Catalysing Exaltation" "Omen of Reinforcements" "Omen of Dextral Crystallisation" "Omen of Sinistral Crystallisation" "Omen of Bartering" "Omen of Chaotic Rarity" "Omen of Chaotic Quantity" "Omen of the Ancients" "An Audience with the King" "Omen of Amelioration" "Omen of Chaotic Monsters" "Omen of Sinistral Exaltation" "Omen of Abyssal Echoes" "Omen of Dextral Exaltation" "Omen of Greater Exaltation" "Omen of Sinistral Necromancy" "Omen of Dextral Necromancy" "Omen of Resurgence" "Omen of Putrefaction" "Omen of the Blackblooded" "Omen of the Liege" "Omen of Gambling" "Omen of Refreshment" "Omen of the Sovereign"
+    SetTextColor Var("Omen Color")
+    SetBorderColor Var("Omen Color")
+
+    Fork "Rareness"
+        Show "Sublime"
+            BaseType == "Omen of Sinistral Annulment" "Omen of Sinistral Erasure" "Omen of Dextral Annulment" "Omen of Dextral Erasure" "Omen of Whittling" "Omen of Light" "Omen of Chance" "Omen of Sanctification"
+            SetFontSize 45
+            SetBackgroundColor Var("Sublime BG Color")
+            MinimapIcon Large Brown Circle
+            PlayEffect Brown
+            PlayAlertSoundPositional 1 300
+        Show "Lofty"
+            BaseType == "Head of the King" "Omen of the Hunt" "Omen of the Blessed" "Omen of Secret Compartments"
+            SetFontSize 40
+            SetBackgroundColor Var("Lofty BG Color")
+            MinimapIcon Medium Brown Circle
+            PlayEffect Brown
+            PlayAlertSoundPositional 6 300
+        Show "Precious"
+            BaseType == "Omen of Chaotic Effectiveness" "Sacred Bloom" "Omen of Catalysing Exaltation" "Omen of Reinforcements" "Omen of Dextral Crystallisation"
+            SetFontSize 32
+            SetBackgroundColor Var("Precious BG Color")
+            MinimapIcon Small Brown Circle
+            PlayEffect Brown
+        Show "Trivial"
+            BaseType == "Omen of Sinistral Crystallisation" "Omen of Bartering" "Omen of Chaotic Rarity" "Omen of Chaotic Quantity" "Omen of the Ancients" "An Audience with the King" "Omen of Amelioration" "Omen of Chaotic Monsters" "Omen of Sinistral Exaltation" "Omen of Abyssal Echoes" "Omen of Dextral Exaltation"
+            SetFontSize 32
+            SetBackgroundColor Var("Trivial BG Color") 240
+            MinimapIcon Small Brown Circle
+            PlayEffect Brown Temp
+        Show "Cheap"
+            BaseType == "Omen of Greater Exaltation" "Omen of Sinistral Necromancy" "Omen of Dextral Necromancy" "Omen of Resurgence" "Omen of Putrefaction" "Omen of the Blackblooded" "Omen of the Liege" "Omen of Gambling" "Omen of Refreshment" "Omen of the Sovereign"
+            SetFontSize 32
+            SetBackgroundColor Var("Cheap BG Color") 200
+
+################################################################################
+# Gem                                                                          #
+################################################################################
+Show "Uncut Gem"
+    BaseType == "Uncut Skill Gem" "Uncut Support Gem" "Uncut Spirit Gem"
+    SetTextColor Var("Gem Color")
+    SetBorderColor Var("Gem Color")
+
+    Fork "BaseType"
+        Show "Uncut Skill/Spirit Gem"
+            BaseType == "Uncut Skill Gem" "Uncut Spirit Gem"
+
+            Fork "Gem Level"
+                Show "High"
+                    GemLevel >= 20
+                    SetFontSize 45
+                    SetBackgroundColor Var("Sublime BG Color")
+                    MinimapIcon Large Blue Triangle
+                    PlayEffect Blue
+                    PlayAlertSoundPositional 1 300
+                Show "Middle"
+                    GemLevel >= 10
+                    SetFontSize 32
+                    SetBackgroundColor Var("Precious BG Color")
+                    MinimapIcon Small Blue Triangle
+                    PlayEffect Blue
+                Show "Low"
+                    GemLevel < 10
+                    SetFontSize 32
+                    SetBackgroundColor Var("Cheap BG Color") 200
+        Show "Uncut Support Gem"
+            BaseType == "Uncut Support Gem"
+
+            Fork "Gem Level"
+                Show "High"
+                    GemLevel >= 5
+                    SetFontSize 32
+                    SetBackgroundColor Var("Trivial BG Color") 240
+                    MinimapIcon Small Blue Triangle
+                    PlayEffect Blue Temp
+                Show "Low"
+                    GemLevel < 5
+                    SetFontSize 32
+                    SetBackgroundColor Var("Cheap BG Color") 200
+
+Show "Lineage Support Gem"
+    BaseType == "Seraph's Heart" "Uul-Netol's Embrace" "Atziri's Communion" "Her Declaration" "Breachlord's Rift" "Garukhan's Resolve" "Uhtred's Augury" "Breachlord's Amalgam" "Vorana's Siege" "Catha's Brilliance" "Rakiata's Flow" "Olroth's Conviction" "Tul's Stillness" "Mórrigan's Insight" "Rigwald's Ferocity" "Atziri's Allure" "Esh's Radiance" "Uhtred's Exodus" "Xoph's Pyre" "Uhtred's Omen" "Styrn's Ferocity" "Esh's Prowess" "Prototype Seventeen" "Khatal's Rejuvenation" "Ahn's Citadel" "Atalui's Bloodletting" "Ixchel's Torment" "Zerphi's Infamy" "Brutus' Brain" "Amanamu's Tithe" "Olroth's Hubris" "Arbiter's Reach" "Medved's Felling" "Ailith's Chimes" "Eonyr's Thunder" "Zarokh's Revolt" "Sione's Temper" "Hayoxi's Fulmination" "Kaom's Madness" "Morgana's Tempest" "Styrn's Mountain" "Dialla's Desire" "Atziri's Impatience" "Xibaqua's Rending" "Zarokh's Refrain" "Uhtred's Constellation" "Trickster's Shard" "Tul's Avalanche" "Doedre's Undoing" "Tecrod's Revenge" "Uhtred's Rite" "Ratha's Assault" "Dominus' Grasp" "Arbiter's Ignition" "Einhar's Beastrite" "Kulemak's Dominion" "Tangmazu's Thurible" "Varashta's Blessing" "Kurgal's Leash" "Arjun's Medal" "Oisín's Oath" "Guatelitzi's Ablation" "Tawhoa's Tending" "Vruun's Aftermath" "Cirel's Cultivation" "Kalisa's Crescendo" "Tasalio's Rhythm" "Bhatair's Vengeance" "Paquate's Pact" "Romira's Requital" "Uruk's Smelting" "Vilenta's Propulsion" "Daresso's Passion" "Vruun's Inevitability" "Tacati's Ire" "Arakaali's Lust"
+    SetTextColor Var("Gem Color")
+    SetBorderColor Var("Gem Color")
+
+    Fork "Rareness"
+        Show "Sublime"
+            BaseType == "Seraph's Heart" "Uul-Netol's Embrace" "Atziri's Communion" "Her Declaration" "Breachlord's Rift" "Garukhan's Resolve" "Uhtred's Augury" "Breachlord's Amalgam" "Vorana's Siege" "Catha's Brilliance" "Rakiata's Flow" "Olroth's Conviction" "Tul's Stillness" "Mórrigan's Insight" "Rigwald's Ferocity" "Atziri's Allure" "Esh's Radiance" "Uhtred's Exodus" "Xoph's Pyre" "Uhtred's Omen" "Styrn's Ferocity" "Esh's Prowess" "Prototype Seventeen" "Khatal's Rejuvenation" "Ahn's Citadel" "Atalui's Bloodletting" "Ixchel's Torment" "Zerphi's Infamy" "Brutus' Brain" "Amanamu's Tithe" "Olroth's Hubris"
+            SetFontSize 45
+            SetBackgroundColor Var("Sublime BG Color")
+            MinimapIcon Large Blue Triangle
+            PlayEffect Blue
+            PlayAlertSoundPositional 1 300
+        Show "Lofty"
+            BaseType == "Arbiter's Reach" "Medved's Felling" "Ailith's Chimes" "Eonyr's Thunder" "Zarokh's Revolt" "Sione's Temper" "Hayoxi's Fulmination" "Kaom's Madness" "Morgana's Tempest" "Styrn's Mountain" "Dialla's Desire" "Atziri's Impatience" "Xibaqua's Rending" "Zarokh's Refrain" "Uhtred's Constellation" "Trickster's Shard"
+            SetFontSize 40
+            SetBackgroundColor Var("Lofty BG Color")
+            MinimapIcon Medium Blue Triangle
+            PlayEffect Blue
+            PlayAlertSoundPositional 6 300
+        Show "Precious"
+            BaseType == "Tul's Avalanche" "Doedre's Undoing" "Tecrod's Revenge" "Uhtred's Rite" "Ratha's Assault" "Dominus' Grasp" "Arbiter's Ignition" "Einhar's Beastrite" "Kulemak's Dominion" "Tangmazu's Thurible" "Varashta's Blessing" "Kurgal's Leash" "Arjun's Medal" "Oisín's Oath" "Guatelitzi's Ablation"
+            SetFontSize 32
+            SetBackgroundColor Var("Precious BG Color")
+            MinimapIcon Small Blue Triangle
+            PlayEffect Blue
+        Show "Trivial"
+            BaseType == "Tawhoa's Tending" "Vruun's Aftermath" "Cirel's Cultivation" "Kalisa's Crescendo"
+            SetFontSize 32
+            SetBackgroundColor Var("Trivial BG Color") 240
+            MinimapIcon Small Blue Triangle
+            PlayEffect Blue Temp
+        Show "Cheap"
+            BaseType == "Tasalio's Rhythm" "Bhatair's Vengeance" "Paquate's Pact" "Romira's Requital" "Uruk's Smelting" "Vilenta's Propulsion" "Daresso's Passion" "Vruun's Inevitability" "Tacati's Ire" "Arakaali's Lust"
+            SetFontSize 32
+            SetBackgroundColor Var("Cheap BG Color") 200
+
+Show "Gem"
+    Class "Gems"
+    SetTextColor Var("Gem Color")
+    SetBorderColor Var("Gem Color")
+    SetFontSize 32
+    SetBackgroundColor Var("Cheap BG Color") 200
+
+################################################################################
+# Unique                                                                       #
+################################################################################
+Show "Unique"
+    Rarity Unique
+    SetTextColor Var("Unique Item Color")
+    SetBorderColor Var("Unique Item Color")
+
+    Fork "Rareness"
+        Show "Sublime"
+            BaseType == "Aberrant Sledge" "Abyss Tablet" "Armoured Cap" "Armoured Vest" "Ashbark Talisman" "Chain Tiara" "Emerald" "Engraved Bracers" "Exquisite Vest" "Fine Bracers" "Gargantuan Mana Flask" "Glacial Fortress" "Golden Charm" "Grand Manchettes" "Grand Spear" "Heartwood Shortbow" "Incense Relic" "Ornate Gauntlets" "Perching Staff" "Primed Quiver" "Pronged Spear" "Ring" "Ruby" "Sapphire" "Silver Charm" "Stoic Sceptre" "Time-Lost Diamond" "Trarthan Cannon" "Twisted Wand" "Two-Stone Ring" "Ultimate Mana Flask" "Unset Ring" "Vase Relic" "Veridical Chain" "Warding Quarterstaff"
+            SetFontSize 45
+            SetBackgroundColor Var("Sublime BG Color")
+            MinimapIcon Large Brown UpsideDownHouse
+            PlayEffect Brown
+            PlayAlertSoundPositional 1 300
+        Show "Lofty"
+            BaseType == "Array Buckler" "Cinched Boots" "Desolate Crossbow" "Diamond" "Felt Cap" "Garment" "Grand Regalia" "Intricate Crest Shield" "Ironclad Vestments" "Lattice Sandals" "Morning Star" "Permafrost Staff" "Reflecting Staff" "Ritual Tablet" "Sacred Focus" "Sacrificial Regalia" "Shrine Sceptre" "Siphoning Wand" "Spiral Wraps" "Stocky Mitts" "Stone Charm" "Temple Tablet" "Thawing Charm" "Timeless Jewel" "Totemic Greatclub" "Utility Wraps" "Winged Spear" "Heavy Belt" "Irradiated Tablet" "Tribal Mask" "Utility Belt"
+            SetFontSize 40
+            SetBackgroundColor Var("Lofty BG Color")
+            MinimapIcon Medium Brown UpsideDownHouse
+            PlayEffect Brown
+            PlayAlertSoundPositional 6 300
+        Show "Precious"
+            BaseType == "Bloodstone Amulet" "Fine Belt" "Gold Amulet" "Jade Amulet" "Lazuli Ring" "Overseer Tablet" "Stellar Amulet" "Abyssal Signet" "Closed Helm" "Crucible Tower Shield" "Grand Cuisses" "Grand Visage" "Lapis Amulet" "Moulded Mitts" "Omen Crest Shield" "Penetrating Quiver" "Primal Markings" "Ravenous Staff" "Revered Vestments" "Silk Robe" "Spiritbone Crown" "Ultimate Life Flask" "Venerable Defender" "Visceral Quiver" "Wide Belt" "Wyrm Quarterstaff" "Altar Robe" "Amethyst Charm" "Amphora Relic" "Ancestral Mail" "Anchorite Garb" "Ancient Leggings" "Antidote Charm" "Antler Focus" "Azure Amulet" "Blacksteel Tower Shield" "Bolstered Mitts" "Breach Tablet" "Broadhead Quiver" "Burnished Gauntlets" "Champion Cuirass" "Coffer Relic" "Conqueror Plate" "Corsair Cap" "Corvus Mantle" "Crimson Amulet" "Crude Bow" "Decorated Helm" "Delirium Tablet" "Double Belt" "Dousing Charm" "Embroidered Gloves" "Enlightened Robe" "Face Mask" "Fanatic Bow" "Forked Spear" "Furtive Wraps" "Gargantuan Life Flask" "Giant Maul" "Gilded Vestments" "Gold Circlet" "Gold Ring" "Grounding Charm" "Heavy Bow" "Heavy Crown" "Helix Spear" "Heraldric Tower Shield" "Heroic Armour" "Iron Greaves" "Jewelled Gloves" "Linen Belt" "Long Belt" "Lunar Amulet" "Magus Tiara" "Mail Belt" "Marching Mace" "Martyr Crown" "Ornate Belt" "Pauascale Gloves" "Pelage Targe" "Plate Belt" "Plated Mace" "Plated Vestments" "Prismatic Ring" "Riveted Mitts" "Rope Cuffs" "Ruby Charm" "Sacral Quiver" "Sacrificial Mantle" "Sapphire Charm" "Sapphire Ring" "Seal Relic" "Secured Leggings" "Shaman Mantle" "Smuggler Coat" "Solar Amulet" "Solid Mask" "Spiked Club" "Spined Bracers" "Spired Greathelm" "Staunching Charm" "Stone Greaves" "Stone Tower Shield" "Tapestry Relic" "Tenebrous Crown" "Topaz Charm" "Torment Club" "Torn Gloves" "Transcendent Mana Flask" "Trimmed Greaves" "Vaal Cuirass" "Velvet Cap" "Viper Cap" "Voodoo Focus" "Wrapped Greathelm"
+            SetFontSize 32
+            SetBackgroundColor Var("Precious BG Color")
+            MinimapIcon Small Brown UpsideDownHouse
+            PlayEffect Brown
+        Show "Trivial"
+            BaseType == "Acrid Wand" "Aged Cuffs" "Amber Amulet" "Amethyst Ring" "Ancient Mail" "Ancient Visor" "Artillery Bow" "Ashen Staff" "Assassin Garb" "Attuned Wand" "Barbed Spear" "Barricade Tower Shield" "Beaded Circlet" "Blazon Crest Shield" "Blunt Quiver" "Bone Raiment" "Bone Wand" "Braced Sabatons" "Braced Tower Shield" "Brimmed Helm" "Bronze Greaves" "Chain Mail" "Changeling Talisman" "Chiming Staff" "Cleric Vestments" "Cloaked Mail" "Composite Bow" "Covered Sabatons" "Covert Hood" "Cowled Helm" "Crescent Quarterstaff" "Crescent Targe" "Crumbling Maul" "Crystal Focus" "Cultist Crown" "Cultist Greathammer" "Death Mask" "Doubled Gauntlets" "Dualstring Bow" "Dyad Crossbow" "Effigial Tower Shield" "Elementalist Robe" "Elite Greathelm" "Emblem Crest Shield" "Embossed Boots" "Emerald Ring" "Engraved Focus" "Execratus Hammer" "Explorer Armour" "Familial Talisman" "Feathered Robe" "Feathered Sandals" "Feathered Tiara" "Felled Greatclub" "Fierce Greathelm" "Fire Quiver" "Firm Bracers" "Flanged Mace" "Forge Maul" "Full Plate" "Fur Plate" "Gauze Wraps" "Gelid Staff" "Goldcast Cuffs" "Gothic Quarterstaff" "Guarded Helm" "Hardwood Spear" "Hardwood Targe" "Havoc Raiment" "Hermit Garb" "Hewn Mask" "Hexer's Robe" "Hooded Mask" "Horned Crown" "Hunter Hood" "Hunting Shoes" "Hunting Spear" "Intricate Gloves" "Iron Buckler" "Iron Crown" "Iron Cuirass" "Iron Ring" "Ironhead Spear" "Jade Tiara" "Jingling Crest Shield" "Kalguuran Cuffs" "Kalguuran Forgehammer" "Keth Raiment" "Knight Armour" "Lace Hood" "Laced Boots" "Lamellar Mail" "Layered Gauntlets" "Leaden Greathammer" "Leather Buckler" "Leather Vest" "Leatherbound Hood" "Linen Wraps" "Lizardscale Boots" "Long Quarterstaff" "Lumbering Talisman" "Mail Sabatons" "Mail Vestments" "Makeshift Crossbow" "Marabout Garb" "Maraketh Cuirass" "Nettle Talisman" "Oak Greathammer" "Omen Sceptre" "Ornate Buckler" "Painted Tower Shield" "Pathfinder Coat" "Pearl Ring" "Pilgrim Vestments" "Plate Gauntlets" "Plated Buckler" "Plated Raiment" "Pointed Maul" "Pyrophyte Staff" "Quilted Vest" "Raider Plate" "Rampart Tower Shield" "Rattling Sceptre" "Rawhide Belt" "Recurve Bow" "Rhoahide Coat" "Ridged Buckler" "Ringmail Gauntlets" "Rogue Armour" "Rough Greaves" "Ruby Ring" "Rusted Cuirass" "Rusted Greathelm" "Scale Mail" "Scalper's Jacket" "Scout's Vest" "Sectioned Bracers" "Serpentscale Coat" "Shabby Hood" "Shielded Helm" "Shortbow" "Shrouded Vest" "Sigil Crest Shield" "Silk Slippers" "Slim Mace" "Smithing Hammer" "Soldier Greathelm" "Sombre Gloves" "Spiked Buckler" "Splintered Tower Shield" "Stacked Sabatons" "Steel Plate" "Steelpoint Quarterstaff" "Steeltoe Boots" "Stitched Gloves" "Straw Sandals" "Strider Vest" "Studded Greatclub" "Studded Vest" "Suede Bracers" "Tattered Robe" "Tempered Mitts" "Temple Maul" "Tense Crossbow" "Threaded Shoes" "Tideseer Mantle" "Titan Mitts" "Tonal Focus" "Topaz Ring" "Toxic Quiver" "Twig Circlet" "Twig Focus" "Vaal Tower Shield" "Vagabond Armour" "Veiled Mask" "Velour Shoes" "Vermeil Circlet" "Vicious Talisman" "Visored Helm" "Volatile Wand" "Voltaic Staff" "Votive Raiment" "War Spear" "Warden Bow" "Warpick" "Warrior Greathelm" "Waxed Jacket" "Wayfarer Jacket" "Wicker Tiara" "Withered Wand" "Wooden Buckler" "Wooden Club" "Woven Focus" "Wrapped Quarterstaff" "Wrapped Sandals" "Zealot Bow"
+            SetFontSize 32
+            SetBackgroundColor Var("Trivial BG Color") 240
+            MinimapIcon Small Brown UpsideDownHouse
+            PlayEffect Brown Temp
+        Show "Unknown"
+            SetFontSize 32
+            SetBackgroundColor Var("Precious BG Color")
+            MinimapIcon Small Brown UpsideDownHouse
+            PlayEffect Brown
+
+    Mixin "Corrupted"
+        Show "Corrupted"
+            Corrupted True
+            SetBorderColor Var("Corrupted Color")
+        Show "Mirrored"
+            Mirrored True
+            SetBorderColor Var("Corrupted Color")
+    Mixin "Enchanted"
+        Show "Enchanted"
+            AnyEnchantment True
+            SetBorderColor Var("Enchanted Color")
+    Mixin "Exceptional"
+        Show "Twice Corrupted"
+            TwiceCorrupted True
+            SetFontSize 45
+            SetBackgroundColor Var("Sublime BG Color")
+            MinimapIcon Large Brown UpsideDownHouse
+            PlayEffect Brown
+            PlayAlertSoundPositional 1 300
+        Show "Vaal Unique Mod"
+            HasVaalUniqueMod True
+            SetFontSize 45
+            SetBackgroundColor Var("Sublime BG Color")
+            MinimapIcon Large Brown UpsideDownHouse
+            PlayEffect Brown
+            PlayAlertSoundPositional 1 300
+        Show "Over Quality"
+            Quality >= 21
+            SetFontSize 45
+            SetBackgroundColor Var("Sublime BG Color")
+            MinimapIcon Large Brown UpsideDownHouse
+            PlayEffect Brown
+            PlayAlertSoundPositional 1 300
+        Show "Over Sockets Large"
+            Sockets >= 3
+            Class == "Body Armours" "Bows" "Crossbows" "Quarterstaves" "Staves" "Talismans" "Two Hand Maces"
+            SetFontSize 45
+            SetBackgroundColor Var("Sublime BG Color")
+            MinimapIcon Large Brown UpsideDownHouse
+            PlayEffect Brown
+            PlayAlertSoundPositional 1 300
+        Show "Over Sockets Small"
+            Sockets >= 2
+            Class == "Boots" "Bucklers" "Foci" "Gloves" "Helmets" "One Hand Maces" "Sceptres" "Shields" "Spears" "Wands"
+            SetFontSize 45
+            SetBackgroundColor Var("Sublime BG Color")
+            MinimapIcon Large Brown UpsideDownHouse
+            PlayEffect Brown
+            PlayAlertSoundPositional 1 300
+################################################################################
+# Equipment                                                                    #
+################################################################################
+#
+# Jewelry(Amulet/Ring)
+#
+Unset "Jewelry"
+    Class "Amulets" "Rings"
+    SetBorderColor Var("Jewelry Color")
+
+    Fork "Rarity"
+        Unset "Rare"
+            Rarity Rare
+            SetFontSize 32
+            SetTextColor Var("Rare Item Color")
+
+            Fork "Base Tier"
+                Show "T1"
+                    BaseType == "Amethyst Ring" "Breach Ring" "Prismatic Ring" "Solar Amulet"
+                    SetFontSize 40
+                    MinimapIcon Medium Yellow UpsideDownHouse
+                    PlayEffect Yellow
+                Show "T2"
+                    BaseType == "Amber Amulet" "Azure Amulet" "Bloodstone Amulet" "Gold Amulet" "Gold Ring" "Jade Amulet" "Lapis Amulet" "Lunar Amulet" "Pearl Ring" "Plate Belt" "Ruby Ring" "Sapphire Ring" "Stellar Amulet" "Topaz Ring" "Unset Ring" "Utility Belt"
+                    MinimapIcon Small Yellow UpsideDownHouse
+                    PlayEffect Yellow Temp
+                Show "T3"
+                    BaseType == "Crimson Amulet" "Double Belt" "Emerald Ring" "Fine Belt" "Heavy Belt" "Iron Ring" "Lazuli Ring" "Long Belt" "Rawhide Belt" "Linen Belt" "Mail Belt" "Ornate Belt" "Wide Belt"
+                Show "High Unidentified Tier"
+                    UnidentifiedItemTier >= 2
+                Show "Has Quality"
+                    Quality > 0
+                Hide "Endgame"
+                    AreaLevel >= 65
+                    SetFontSize 18
+                Show "Leveling"
+                    AreaLevel < 65
+        Unset "Magic"
+            Rarity Magic
+            SetFontSize 32
+            SetTextColor Var("Magic Item Color")
+
+            Fork "Endgame"
+                Show "High Unidentified Tier"
+                    UnidentifiedItemTier >= 2
+                Show "Has Quality"
+                    Quality > 0
+                Hide "Endgame"
+                    AreaLevel >= 65
+                    SetFontSize 18
+                Show "Leveling"
+                    AreaLevel < 65
+        Unset "Normal"
+            Rarity Normal
+            SetFontSize 32
+            SetTextColor Var("Normal Item Color")
+
+            Fork "Endgame"
+                Show "Has Quality"
+                    Quality > 0
+                Hide "Endgame"
+                    AreaLevel >= 65
+                    SetFontSize 18
+                Show "Leveling"
+                    AreaLevel < 65
+    Mixin "Unidentified Item Tier"
+        Show "Tier 4"
+            UnidentifiedItemTier >= 4
+            SetFontSize 40
+            SetTextColor Var("Tier4 Color")
+            SetBorderColor Var("Tier4 Color")
+            MinimapIcon Large Red UpsideDownHouse
+            PlayEffect Red
+        Show "Tier 3"
+            UnidentifiedItemTier = 3
+            SetFontSize 32
+            SetTextColor Var("Tier3 Color")
+            SetBorderColor Var("Tier3 Color")
+            MinimapIcon Medium Yellow UpsideDownHouse
+            PlayEffect Yellow
+        Show "Tier 2"
+            UnidentifiedItemTier = 2
+            MinimapIcon Small White UpsideDownHouse
+            PlayEffect White Temp
+    Mixin "ItemLevel"
+        Show "High ItemLevel"
+            ItemLevel >= 82
+            SetBackgroundColor Var("High ItemLevel BG Color")
+        Show "Middle ItemLevel"
+            ItemLevel >= 75
+            ItemLevel <= 81
+            SetBackgroundColor Var("Middle ItemLevel BG Color")
+    Mixin "Quality"
+        Show "Has Quality"
+            Quality > 0
+            SetTextColor Var("Has Quality Accessory Color")
+            SetBorderColor Var("Has Quality Accessory Color")
+            SetBackgroundColor Var("Lofty BG Color")
+
+    Mixin "Corrupted"
+        Show "Corrupted"
+            Corrupted True
+            SetBorderColor Var("Corrupted Color")
+        Show "Mirrored"
+            Mirrored True
+            SetBorderColor Var("Corrupted Color")
+    Mixin "Enchanted"
+        Show "Enchanted"
+            AnyEnchantment True
+            SetBorderColor Var("Enchanted Color")
+#
+# Belt
+#
+Unset "Belts"
+    Class "Belts"
+    SetBorderColor Var("Jewelry Color")
+
+    Fork "Rarity"
+        Unset "Rare"
+            Rarity Rare
+            SetFontSize 32
+            SetTextColor Var("Rare Item Color")
+
+            Fork "Base Tier"
+                Show "T1"
+                    BaseType == "Amethyst Ring" "Breach Ring" "Prismatic Ring" "Solar Amulet"
+                    SetFontSize 40
+                    MinimapIcon Medium Yellow UpsideDownHouse
+                    PlayEffect Yellow
+                Show "T2"
+                    BaseType == "Amber Amulet" "Azure Amulet" "Bloodstone Amulet" "Gold Amulet" "Gold Ring" "Jade Amulet" "Lapis Amulet" "Lunar Amulet" "Pearl Ring" "Plate Belt" "Ruby Ring" "Sapphire Ring" "Stellar Amulet" "Topaz Ring" "Unset Ring" "Utility Belt"
+                    MinimapIcon Small Yellow UpsideDownHouse
+                    PlayEffect Yellow Temp
+                Show "T3"
+                    BaseType == "Crimson Amulet" "Double Belt" "Emerald Ring" "Fine Belt" "Heavy Belt" "Iron Ring" "Lazuli Ring" "Long Belt" "Rawhide Belt" "Linen Belt" "Mail Belt" "Ornate Belt" "Wide Belt"
+                Show "High Unidentified Tier"
+                    UnidentifiedItemTier >= 2
+                Show "Has Quality"
+                    Quality > 0
+                Hide "Endgame"
+                    AreaLevel >= 65
+                    SetFontSize 18
+                Show "Leveling"
+                    AreaLevel < 65
+        Unset "Magic"
+            Rarity Magic
+            SetFontSize 32
+            SetTextColor Var("Magic Item Color")
+
+            Fork "Endgame"
+                Show "High Unidentified Tier"
+                    UnidentifiedItemTier >= 2
+                Show "Has Quality"
+                    Quality > 0
+                Hide "Endgame"
+                    AreaLevel >= 65
+                    SetFontSize 18
+                Prop("Magic Equipment Activity") "Leveling"
+                    AreaLevel < 65
+        Unset "Normal"
+            Rarity Normal
+            SetFontSize 32
+            SetTextColor Var("Normal Item Color")
+
+            Fork "Endgame"
+                Show "Has Quality"
+                    Quality > 0
+                Hide "Endgame"
+                    AreaLevel >= 65
+                    SetFontSize 18
+                Prop("Normal Equipment Activity") "Leveling"
+                    AreaLevel < 65
+    Mixin "Unidentified Item Tier"
+        Show "Tier 4"
+            UnidentifiedItemTier >= 4
+            SetFontSize 40
+            SetTextColor Var("Tier4 Color")
+            SetBorderColor Var("Tier4 Color")
+            MinimapIcon Large Red UpsideDownHouse
+            PlayEffect Red
+        Show "Tier 3"
+            UnidentifiedItemTier = 3
+            SetFontSize 32
+            SetTextColor Var("Tier3 Color")
+            SetBorderColor Var("Tier3 Color")
+            MinimapIcon Medium Yellow UpsideDownHouse
+            PlayEffect Yellow
+        Show "Tier 2"
+            UnidentifiedItemTier = 2
+            MinimapIcon Small White UpsideDownHouse
+            PlayEffect White Temp
+    Mixin "ItemLevel"
+        Show "High ItemLevel"
+            ItemLevel >= 82
+            SetBackgroundColor Var("High ItemLevel BG Color")
+        Show "Middle ItemLevel"
+            ItemLevel >= 75
+            ItemLevel <= 81
+            SetBackgroundColor Var("Middle ItemLevel BG Color")
+    Mixin "Quality"
+        Show "Has Quality"
+            Quality > 0
+            SetTextColor Var("Has Quality Accessory Color")
+            SetBorderColor Var("Has Quality Accessory Color")
+            SetBackgroundColor Var("Lofty BG Color")
+
+    Mixin "Corrupted"
+        Show "Corrupted"
+            Corrupted True
+            SetBorderColor Var("Corrupted Color")
+        Show "Mirrored"
+            Mirrored True
+            SetBorderColor Var("Corrupted Color")
+    Mixin "Enchanted"
+        Show "Enchanted"
+            AnyEnchantment True
+            SetBorderColor Var("Enchanted Color")
+#
+# Weapon/Gear
+#
+Unset "Weapon/Gear"
+    Class Var("Weapons") Var("Gears")
+
+    Fork "Rarity"
+        Unset "Rare"
+            Rarity Rare
+            SetFontSize 32
+            SetTextColor Var("Rare Item Color")
+
+            Fork "Base Tier"
+                Show "T1"
+                    BaseType == "Adherent Cuffs" "Akoyan Spear" "Alpha Talisman" "Ancestral Tiara" "Blacksteel Crest Shield" "Blacksteel Gauntlets" "Blacksteel Sabatons" "Bolting Quarterstaff" "Chiming Staff" "Conjurer Mantle" "Corsair Coat" "Cryptic Crown" "Cryptic Leggings" "Daggerfoot Shoes" "Dastard Armour" "Death Mail" "Desert Buckler" "Desolate Crossbow" "Drakeskin Boots" "Dueling Wand" "Falconer's Jacket" "Fanatic Greathammer" "Flying Spear" "Freebooter Cap" "Galvanic Wand" "Gemini Bow" "Gladiatorial Helm" "Golden Targe" "Grinning Mask" "Imperial Greathelm" "Jade Talisman" "Maji Talisman" "Marauding Mace" "Massive Greathammer" "Massive Mitts" "Obliterator Bow" "Omen Sceptre" "Paralysing Staff" "Polished Bracers" "Primed Quiver" "Rattling Sceptre" "Razor Quarterstaff" "Secured Wraps" "Sekhema Sandals" "Siege Crossbow" "Sinister Quarterstaff" "Sirenscale Gloves" "Skullcrusher Quarterstaff" "Sleek Jacket" "Slipstrike Vest" "Soldier Cuirass" "Tasalian Focus" "Tasalian Greaves" "Tawhoan Tower Shield" "Trarthan Cannon" "Vile Robe" "Warlord Cuirass" "Warmonger Bow" "Withered Wand" "Wolfskin Mantle"
+                    SetFontSize 40
+                    MinimapIcon Medium Yellow UpsideDownHouse
+                    PlayEffect Yellow
+                Show "T2"
+                    BaseType == "Acrid Wand" "Aegis Quarterstaff" "Akoyan Club" "Ancient Buckler" "Ancient Cuffs" "Apostle Leggings" "Ashbark Talisman" "Attuned Wand" "Austere Garb" "Barbed Bracers" "Baroque Targe" "Cavalry Boots" "Champion Helm" "Charmed Shoes" "Cinched Boots" "Commander Gauntlets" "Cryptic Helm" "Cultist Gauntlets" "Death Mantle" "Desert Cap" "Divine Crown" "Dragonscale Boots" "Dreaming Quarterstaff" "Elegant Crossbow" "Elegant Wraps" "Fanatic Bow" "Fang Talisman" "Faridun Mask" "Feathered Raiment" "Flexed Crossbow" "Flowing Raiment" "Fortified Hammer" "Fortress Sabatons" "Fortress Tower Shield" "Fungal Talisman" "Gemini Crossbow" "Gleaming Cuffs" "Grand Bracers" "Grand Spear" "Guardian Bow" "Guardian Spear" "Kamasan Tiara" "Leyline Focus" "Luxurious Slippers" "Masked Greathelm" "Noble Sabatons" "Opulent Gloves" "Ornate Greaves" "Ornate Mitts" "Ornate Plate" "Paragon Greathelm" "Penetrating Quiver" "Quickslip Shoes" "Rambler Jacket" "Reaping Staff" "Roaring Staff" "Ruination Maul" "Sacramental Robe" "Sacred Focus" "Saintly Crown" "Sanctified Staff" "Sandsworn Sandals" "Seastorm Mantle" "Shrouded Mail" "Siphoning Wand" "Soaring Mask" "Soaring Spear" "Soaring Targe" "Sorcerous Tiara" "Spiked Spear" "Stalking Bracers" "Stalking Spear" "Stoic Sceptre" "Strife Pick" "Striking Quarterstaff" "Swiftstalker Coat" "Tawhoan Greatclub" "Thane Mail" "Thunder Talisman" "Trapper Hood" "Utzaal Cuirass" "Vaal Crest Shield" "Vaal Gloves" "Vaal Greaves" "Vaal Mitts" "Vaal Tower Shield" "Vaal Wraps" "Visceral Quiver" "Volant Quiver" "Voltaic Staff" "Warlock Leggings" "Woven Cap" "Wrath Sceptre" "Wyrmscale Coat"
+                    MinimapIcon Small Yellow UpsideDownHouse
+                    PlayEffect Yellow Temp
+                Show "T3"
+                    BaseType == "Adorned Wraps" "Anvil Maul" "Ashen Staff" "Avian Mask" "Bastion Sabatons" "Bladed Quarterstaff" "Bone Wand" "Bound Cuffs" "Bound Sandals" "Brigand Mask" "Bulwark Greaves" "Cannonade Crossbow" "Carved Greaves" "Cassis Helm" "Cavalry Bow" "Ceremonial Robe" "Condemned Talisman" "Crown Mace" "Deerstalker Hood" "Druidic Crown" "Druidic Focus" "Dunerunner Sandals" "Engraved Crossbow" "Faithful Leggings" "Feathered Mitts" "Flanged Mace" "Gelid Staff" "Gold Gloves" "Golden Mail" "Goldworked Tower Shield" "Grim Gloves" "Guardian Quarterstaff" "Gutspike Buckler" "Hallowed Focus" "Hawker's Jacket" "Heartcarver Mantle" "Inquisitor Crown" "Intricate Crest Shield" "Ironwood Greathammer" "Ironwood Shortbow" "Jungle Tiara" "Knightly Mitts" "Lizardscale Coat" "Lunar Quarterstaff" "Mammoth Targe" "Massive Spear" "Molten Hammer" "Noble Greathelm" "Orichalcum Spear" "Ornate Buckler" "Ornate Cuffs" "Pronged Spear" "Pyrophyte Staff" "Royal Tower Shield" "Sacred Maul" "Seaglass Spear" "Sekheman Crest Shield" "Serpentscale Boots" "Shamanistic Leggings" "Shrine Sceptre" "Skycrown Tiara" "Spiked Bracers" "Spiny Talisman" "Steelmail Gauntlets" "Stone Cuirass" "Stout Crossbow" "Toxic Quiver" "Trailblazer Armour" "Treerunner Shoes" "Twin Bow" "Two-Point Quiver" "Veteran Sabatons" "Volatile Wand" "Wanderer Shoes" "War Wraps" "Warded Helm" "Warmonger Greathelm" "Wildwood Talisman" "Wingbeat Talisman" "Zealot Gauntlets" "Adherent Bow" "Adherent's Raiment" "Ancient Mitts" "Arrayed Focus" "Avian Targe" "Bandit Mace" "Baroque Gloves" "Bladeguard Buckler" "Bleak Crossbow" "Blunt Quiver" "Branched Spear" "Buckled Wraps" "Bulwark Tower Shield" "Cabalist Helm" "Corsair Cap" "Covered Sabatons" "Cruel Talisman" "Cultist Focus" "Detailed Mitts" "Disintegrating Maul" "Elegant Greathelm" "Elegant Greaves" "Elegant Plate" "Elegant Slippers" "Embroidered Gloves" "Fierce Greathelm" "Fine Bracers" "Flared Boots" "Flax Sandals" "Fury Talisman" "Glowering Crest Shield" "Goldcast Cuffs" "Hallowed Crown" "Hatungo Garb" "Heavy Greathammer" "Heavy Plate" "Helix Spear" "Howling Talisman" "Hunting Shoes" "Itinerant Jacket" "Jade Tiara" "Jagged Spear" "Jingling Buckler" "Layered Vest" "Leatherbound Hood" "Lizardscale Boots" "Mantled Mail" "Marching Mace" "Militant Bow" "Noble Tower Shield" "Occultist Mantle" "Pariah Mask" "Plate Gauntlets" "Plated Vestments" "Quartered Crest Shield" "Reefsteel Greaves" "Refined Bracers" "River Raiment" "Roaring Talisman" "Runner Vest" "Sandsworn Tiara" "Serrated Quiver" "Smooth Quarterstaff" "Solid Mask" "Spined Bracers" "Spiral Wraps" "Steelpoint Shoes" "Stone Targe" "Structured Hammer" "Studded Boots" "Twin Crossbow" "Waxing Quarterstaff" "Weaver Leggings" "Wrapped Cap"
+                Show "High Unidentified Tier"
+                    UnidentifiedItemTier >= 2
+                Show "Has Quality"
+                    Quality > 0
+                Show "Has Sockets"
+                    Sockets > 0
+                Hide "Endgame"
+                    AreaLevel >= 65
+                    SetFontSize 18
+                Show "Leveling"
+                    AreaLevel < 65
+        Unset "Magic"
+            Rarity Magic
+            SetFontSize 32
+            SetTextColor Var("Magic Item Color")
+
+            Fork "Endgame"
+                Show "High Unidentified Tier"
+                    UnidentifiedItemTier >= 2
+                Show "Has Quality"
+                    Quality > 0
+                Show "Has Sockets"
+                    Sockets > 0
+                Hide "Endgame"
+                    AreaLevel >= 65
+                    SetFontSize 18
+                Prop("Magic Equipment Activity") "Leveling"
+                    AreaLevel < 65
+        Unset "Normal"
+            Rarity Normal
+            SetFontSize 32
+            SetTextColor Var("Normal Item Color")
+
+            Fork "Endgame"
+                Show "Has Quality"
+                    Quality > 0
+                Show "Has Sockets"
+                    Sockets > 0
+                Hide "Endgame"
+                    AreaLevel >= 65
+                    SetFontSize 18
+                Prop("Normal Equipment Activity") "Leveling"
+                    AreaLevel < 65
+    Mixin "Unidentified Item Tier"
+        Show "Tier 4"
+            UnidentifiedItemTier >= 4
+            SetFontSize 40
+            SetTextColor Var("Tier4 Color")
+            SetBorderColor Var("Tier4 Color")
+            MinimapIcon Large Red UpsideDownHouse
+            PlayEffect Red
+        Show "Tier 3"
+            UnidentifiedItemTier = 3
+            SetFontSize 32
+            SetTextColor Var("Tier3 Color")
+            SetBorderColor Var("Tier3 Color")
+            MinimapIcon Medium Yellow UpsideDownHouse
+            PlayEffect Yellow
+        Show "Tier 2"
+            UnidentifiedItemTier = 2
+            MinimapIcon Small White UpsideDownHouse
+            PlayEffect White Temp
+    Mixin "ItemLevel"
+        Show "High ItemLevel"
+            ItemLevel >= 82
+            SetBackgroundColor Var("High ItemLevel BG Color")
+        Show "Middle ItemLevel"
+            ItemLevel >= 75
+            ItemLevel <= 81
+            SetBackgroundColor Var("Middle ItemLevel BG Color")
+    Mixin "Quality"
+        Show "Has Quality"
+            Quality > 0
+            SetBorderColor Var("Salvage Color")
+    Mixin "Sockets"
+        Show "Has Sockets"
+            Sockets > 0
+            SetBorderColor Var("Salvage Color")
+
+    Mixin "Corrupted"
+        Show "Corrupted"
+            Corrupted True
+            SetBorderColor Var("Corrupted Color")
+        Show "Mirrored"
+            Mirrored True
+            SetBorderColor Var("Corrupted Color")
+    Mixin "Enchanted"
+        Show "Enchanted"
+            AnyEnchantment True
+            SetBorderColor Var("Enchanted Color")
+    Mixin "Exceptional"
+        Show "Over Quality"
+            Corrupted False
+            Quality >= 27
+            SetFontSize 45
+            MinimapIcon Large Red UpsideDownHouse
+            PlayEffect Red
+            PlayAlertSoundPositional 1 300
+        Show "Over Sockets Large"
+            Corrupted False
+            Sockets >= 3
+            Class == "Body Armours" "Bows" "Crossbows" "Quarterstaves" "Staves" "Talismans" "Two Hand Maces"
+            SetFontSize 45
+            MinimapIcon Large Red UpsideDownHouse
+            PlayEffect Red
+            PlayAlertSoundPositional 1 300
+        Show "Over Sockets Small"
+            Corrupted False
+            Sockets >= 2
+            Class == "Boots" "Bucklers" "Foci" "Gloves" "Helmets" "One Hand Maces" "Sceptres" "Shields" "Spears" "Wands"
+            SetFontSize 45
+            MinimapIcon Large Red UpsideDownHouse
+            PlayEffect Red
+            PlayAlertSoundPositional 1 300
+################################################################################
+# Flask                                                                        #
+################################################################################
+Show "Quality Flask"
+    Class "Flask"
+    Quality > 0
+    SetTextColor Var("Flask Color")
+    SetBorderColor Var("Flask Color")
+    SetFontSize 32
+    SetBackgroundColor Var("Trivial BG Color") 240
+    MinimapIcon Small Blue Raindrop
+    PlayEffect Blue Temp
+
+Unset "Flask"
+    Class "Flask"
+    SetTextColor Var("Flask Color")
+    SetBorderColor Var("Flask Color")
+
+    Fork "DropLevel"
+        Unset "High"
+            DropLevel >= 60
+
+            Fork "AreaLevel"
+                Hide "Very High"
+                    AreaLevel >= 74
+                    SetFontSize 18
+                Show "High"
+                    AreaLevel >= 64
+                    SetFontSize 32
+                    SetBackgroundColor Var("Cheap BG Color") 200
+                Show "Middle"
+                    AreaLevel >= 45
+                    SetFontSize 32
+                    SetBackgroundColor Var("Cheap BG Color") 200
+                Show "Low"
+                    AreaLevel < 45
+                    SetFontSize 32
+                    SetBackgroundColor Var("Cheap BG Color") 200
+        Unset "Middle"
+            DropLevel < 60
+
+            Fork "AreaLevel"
+                Hide "High"
+                    AreaLevel >= 64
+                    SetFontSize 18
+                Show "Middle"
+                    AreaLevel >= 45
+                    SetFontSize 32
+                    SetBackgroundColor Var("Cheap BG Color") 200
+                Show "Low"
+                    AreaLevel < 45
+                    SetFontSize 32
+                    SetBackgroundColor Var("Cheap BG Color") 200
+        Unset "Low"
+            DropLevel < 40
+
+            Fork "AreaLevel"
+                Hide "High"
+                    AreaLevel >= 64
+                    SetFontSize 18
+                Hide "Middle"
+                    AreaLevel >= 45
+                    SetFontSize 18
+                Show "Low"
+                    AreaLevel < 45
+                    SetFontSize 32
+                    SetBackgroundColor Var("Cheap BG Color") 200
+
+################################################################################
+# Charm                                                                        #
+################################################################################
+Show "Charm"
+    Class "Charm"
+    SetTextColor Var("Charm Color")
+    SetBorderColor Var("Charm Color")
+    SetFontSize 32
+    SetBackgroundColor Var("Cheap BG Color") 200
+
+    Mixin "BaseType"
+        Show "Golden Charm"
+            BaseType "Golden Charm"
+            SetFontSize 40
+            SetBackgroundColor Var("Lofty BG Color")
+            MinimapIcon Medium Brown Raindrop
+            PlayEffect Brown
+            PlayAlertSoundPositional 6 300
+
+################################################################################
+# Tablet                                                                       #
+################################################################################
+Show "Tablet"
+    BaseType "Tablet"
+    SetTextColor Var("Tablet Color")
+    SetBorderColor Var("Tablet Color")
+    SetFontSize 32
+    SetBackgroundColor Var("Cheap BG Color") 200
+
+################################################################################
+# Jewel                                                                        #
+################################################################################
+Show "Jewel"
+    Class "Jewel"
+    SetTextColor Var("Jewel Color")
+    SetBorderColor Var("Jewel Color")
+    SetFontSize 32
+    SetBackgroundColor Var("Trivial BG Color") 240
+    MinimapIcon Small Grey Kite
+    PlayEffect Grey Temp
+
+    Mixin "Corrupted"
+        Show "Corrupted"
+            Corrupted True
+            SetBorderColor Var("Corrupted Color")
+################################################################################
+# Augment                                                                      #
+################################################################################
+Show "Rune"
+    BaseType == "Aldur's Legacy" "Perfect Resolve Rune" "Emergent Possibility" "Perfect Vision Rune" "Perfect Ward Rune" "Perfect Adept Rune" "Perfect Mind Rune" "Perfect Storm Rune" "Perfect Inspiration Rune" "Perfect Robust Rune" "Emergent Protection" "Emergent Vigour" "Perfect Body Rune" "Serle's Triumph" "Warding Rune of Heart" "Perfect Iron Rune" "Astrid's Creativity" "Perfect Desert Rune" "Cadigan's Epiphany" "Perfect Rebirth Rune" "Vorana's Carnage" "Perfect Glacial Rune" "Warding Rune of Reinforcement" "Ancient Rune of Decay" "Rune of Vitality" "The Greatwolf's Rune of Willpower" "Warding Rune of Annihilation" "Saqawal's Rune of Memory" "Greater Ward Rune" "Warding Rune of Equinox" "Rune of Reach" "Thrud's Might" "Greater Rune of Tithing" "Rune of Foundations" "Storm Rune" "Medved's Tending" "Rune of the Hunt" "Kolr's Hunt" "Saqawal's Rune of Erosion" "Warding Rune of Obsession" "Countess Seske's Rune of Archery" "Rune of the Prism" "Ancient Rune of Shattering" "Warding Rune of Salvaging" "Masterwork Rune" "Warding Rune of Armature" "Greater Rune of Alacrity" "Rune of Renown" "Ward Rune" "Fenumus' Rune of Agony" "Thane Leld's Rune of Spring" "Greater Rune of Leadership" "Betrayal of Aldur" "Ancient Rune of Retaliation" "Ancient Rune of the Horde" "Courtesan Mannan's Rune of Cruelty" "Emergent Instinct" "Warding Rune of Hollowing" "The Greatwolf's Rune of Claws" "Ancient Rune of Splinters" "Thane Grannell's Rune of Mastery" "Warding Rune of Nourishment" "Ancient Rune of Witchcraft" "Rune of Acrobatics" "Uhtred's Sidereus" "Rune of Consistency" "Rune of the Blossom" "Saqawal's Rune of the Sky" "Rune of Accumulation" "Craiceann's Rune of Recovery" "Rune of Culmination" "Ire of Aldur" "Passion of Aldur" "Farrul's Rune of the Chase" "Ancient Rune of Control" "Ancient Rune of the Titan" "Greater Charging Rune" "Craiceann's Rune of Warding" "Fenumus' Rune of Draining" "Fenumus' Rune of Spinning" "Lady Hestra's Rune of Winter" "Thane Girt's Rune of Wildness" "Thane Myrk's Rune of Summer" "Greater Mind Rune" "Greater Vision Rune" "Hedgewitch Assandra's Rune of Wisdom" "Warding Rune of Protection" "Lesser Robust Rune" "Greater Inspiration Rune" "Greater Resolve Rune" "Farrul's Rune of the Hunt" "Rebirth Rune" "Breath of Aldur" "Greater Body Rune" "Vision Rune" "Inspiration Rune" "Lesser Iron Rune" "Katla's Gloom" "Greater Rebirth Rune" "Desert Rune" "Greater Adept Rune" "Body Rune" "Lesser Glacial Rune" "Greater Glacial Rune" "Greater Desert Rune" "Lesser Resolve Rune" "Lesser Storm Rune" "Greater Iron Rune" "Mind Rune" "Glacial Rune" "Iron Rune" "Greater Robust Rune" "Greater Storm Rune" "Greater Stone Rune" "Ancient Rune of Animosity" "Ancient Rune of Detonation" "Stone Rune"
+    SetTextColor Var("Augment Color")
+    SetBorderColor Var("Augment Color")
+
+    Fork "Rareness"
+        Show "Sublime"
+            BaseType == "Aldur's Legacy" "Perfect Resolve Rune" "Emergent Possibility" "Perfect Vision Rune" "Perfect Ward Rune" "Perfect Adept Rune" "Perfect Mind Rune" "Perfect Storm Rune" "Perfect Inspiration Rune" "Perfect Robust Rune" "Emergent Protection" "Emergent Vigour" "Perfect Body Rune" "Serle's Triumph" "Warding Rune of Heart" "Perfect Iron Rune" "Astrid's Creativity" "Perfect Desert Rune" "Cadigan's Epiphany" "Perfect Rebirth Rune" "Vorana's Carnage" "Perfect Glacial Rune" "Warding Rune of Reinforcement" "Ancient Rune of Decay" "Rune of Vitality" "The Greatwolf's Rune of Willpower" "Warding Rune of Annihilation" "Saqawal's Rune of Memory" "Greater Ward Rune" "Warding Rune of Equinox" "Rune of Reach" "Thrud's Might"
+            SetFontSize 45
+            SetBackgroundColor Var("Sublime BG Color")
+            MinimapIcon Large Blue Square
+            PlayEffect Blue
+            PlayAlertSoundPositional 1 300
+        Show "Lofty"
+            BaseType == "Greater Rune of Tithing" "Rune of Foundations" "Storm Rune" "Medved's Tending" "Rune of the Hunt" "Kolr's Hunt" "Saqawal's Rune of Erosion" "Warding Rune of Obsession" "Countess Seske's Rune of Archery" "Rune of the Prism" "Ancient Rune of Shattering" "Warding Rune of Salvaging" "Masterwork Rune" "Warding Rune of Armature" "Greater Rune of Alacrity" "Rune of Renown" "Ward Rune" "Fenumus' Rune of Agony" "Thane Leld's Rune of Spring" "Greater Rune of Leadership" "Betrayal of Aldur" "Ancient Rune of Retaliation" "Ancient Rune of the Horde" "Courtesan Mannan's Rune of Cruelty" "Emergent Instinct" "Warding Rune of Hollowing" "The Greatwolf's Rune of Claws" "Ancient Rune of Splinters" "Thane Grannell's Rune of Mastery" "Warding Rune of Nourishment" "Ancient Rune of Witchcraft" "Rune of Acrobatics" "Uhtred's Sidereus" "Rune of Consistency" "Rune of the Blossom" "Saqawal's Rune of the Sky" "Rune of Accumulation" "Craiceann's Rune of Recovery" "Rune of Culmination" "Ire of Aldur" "Passion of Aldur" "Farrul's Rune of the Chase" "Ancient Rune of Control"
+            SetFontSize 40
+            SetBackgroundColor Var("Lofty BG Color")
+            MinimapIcon Medium Blue Square
+            PlayEffect Blue
+            PlayAlertSoundPositional 6 300
+        Show "Precious"
+            BaseType == "Ancient Rune of the Titan" "Greater Charging Rune" "Craiceann's Rune of Warding" "Fenumus' Rune of Draining" "Fenumus' Rune of Spinning" "Lady Hestra's Rune of Winter" "Thane Girt's Rune of Wildness" "Thane Myrk's Rune of Summer" "Greater Mind Rune" "Greater Vision Rune"
+            SetFontSize 32
+            SetBackgroundColor Var("Precious BG Color")
+            MinimapIcon Small Blue Square
+            PlayEffect Blue
+        Show "Trivial"
+            BaseType == "Hedgewitch Assandra's Rune of Wisdom" "Warding Rune of Protection" "Lesser Robust Rune" "Greater Inspiration Rune" "Greater Resolve Rune" "Farrul's Rune of the Hunt" "Rebirth Rune" "Breath of Aldur" "Greater Body Rune"
+            SetFontSize 32
+            SetBackgroundColor Var("Trivial BG Color") 240
+            MinimapIcon Small Blue Square
+            PlayEffect Blue Temp
+        Show "Cheap"
+            BaseType == "Vision Rune" "Inspiration Rune" "Lesser Iron Rune" "Katla's Gloom" "Greater Rebirth Rune" "Desert Rune" "Greater Adept Rune" "Body Rune" "Lesser Glacial Rune" "Greater Glacial Rune" "Greater Desert Rune" "Lesser Resolve Rune" "Lesser Storm Rune" "Greater Iron Rune" "Mind Rune" "Glacial Rune" "Iron Rune" "Greater Robust Rune" "Greater Storm Rune" "Greater Stone Rune" "Ancient Rune of Animosity" "Ancient Rune of Detonation" "Stone Rune"
+            SetFontSize 32
+            SetBackgroundColor Var("Cheap BG Color") 200
+
+Show "Idol"
+    BaseType == "Carved Majesty" "Carved Tenacity" "Idol of Thruldana" "Fox Idol" "Idol of Sirrius" "Carved Cunning" "Idol of Ralakesh" "Stoat Idol" "Idol of Alira" "Idol of Yeena" "Idol of Kraityn" "Bear Idol" "Idol of Eramir" "Idol of Grold" "Idol of the Sycophant" "Idol of Greust" "Idol of Eeshta" "Idol of Maxarius" "Idol of Egrin" "Idol of the Pharisee" "Carved Mischief" "Idol of Oak" "Panther Idol" "Boar Idol" "Hawk Idol" "Idol of the Martyr" "Rabbit Idol" "Snake Idol" "Wolf Idol" "Cat Idol" "Owl Idol" "Ox Idol" "Idol of Silk" "Primate Idol" "Stag Idol"
+    SetTextColor Var("Augment Color")
+    SetBorderColor Var("Augment Color")
+
+    Fork "Rareness"
+        Show "Sublime"
+            BaseType == "Carved Majesty" "Carved Tenacity" "Idol of Thruldana" "Fox Idol" "Idol of Sirrius" "Carved Cunning"
+            SetFontSize 45
+            SetBackgroundColor Var("Sublime BG Color")
+            MinimapIcon Large Blue Square
+            PlayEffect Blue
+            PlayAlertSoundPositional 1 300
+        Show "Lofty"
+            BaseType == "Idol of Ralakesh" "Stoat Idol" "Idol of Alira" "Idol of Yeena" "Idol of Kraityn" "Bear Idol" "Idol of Eramir" "Idol of Grold" "Idol of the Sycophant" "Idol of Greust" "Idol of Eeshta" "Idol of Maxarius" "Idol of Egrin" "Idol of the Pharisee" "Carved Mischief"
+            SetFontSize 40
+            SetBackgroundColor Var("Lofty BG Color")
+            MinimapIcon Medium Blue Square
+            PlayEffect Blue
+            PlayAlertSoundPositional 6 300
+        Show "Precious"
+            BaseType == "Idol of Oak" "Panther Idol" "Boar Idol" "Hawk Idol" "Idol of the Martyr" "Rabbit Idol" "Snake Idol" "Wolf Idol" "Cat Idol"
+            SetFontSize 32
+            SetBackgroundColor Var("Precious BG Color")
+            MinimapIcon Small Blue Square
+            PlayEffect Blue
+        Show "Trivial"
+            BaseType == "Owl Idol"
+            SetFontSize 32
+            SetBackgroundColor Var("Trivial BG Color") 240
+            MinimapIcon Small Blue Square
+            PlayEffect Blue Temp
+        Show "Cheap"
+            BaseType == "Ox Idol" "Idol of Silk" "Primate Idol" "Stag Idol"
+            SetFontSize 32
+            SetBackgroundColor Var("Cheap BG Color") 200
+
+################################################################################
+# Essence                                                                      #
+################################################################################
+Show "Essence"
+    BaseType "Essence"
+    SetTextColor Var("Essence Color")
+    SetBorderColor Var("Essence Color")
+
+    Fork "Rareness"
+        Show "Lofty"
+            BaseType == "Essence of Delirium" "Essence of the Breach" "Greater Essence of Seeking" "Perfect Essence of Alacrity" "Perfect Essence of Ice" "Greater Essence of Opulence"
+            SetFontSize 40
+            SetBackgroundColor Var("Lofty BG Color")
+            MinimapIcon Medium Blue Star
+            PlayEffect Blue
+            PlayAlertSoundPositional 6 300
+        Show "Precious"
+            BaseType == "Perfect Essence of Haste" "Essence of Horror" "Essence of Hysteria" "Perfect Essence of Battle" "Greater Essence of Command" "Lesser Essence of Abrasion" "Perfect Essence of Flames" "Perfect Essence of Abrasion"
+            SetFontSize 32
+            SetBackgroundColor Var("Precious BG Color")
+            MinimapIcon Small Blue Star
+            PlayEffect Blue
+        Show "Trivial"
+            BaseType == "Perfect Essence of Sorcery" "Greater Essence of Ruin" "Essence of the Abyss" "Greater Essence of Insulation" "Essence of Insanity" "Perfect Essence of Command" "Perfect Essence of Enhancement" "Greater Essence of Enhancement"
+            SetFontSize 32
+            SetBackgroundColor Var("Trivial BG Color") 240
+            MinimapIcon Small Blue Star
+            PlayEffect Blue Temp
+        Show "Cheap"
+            BaseType "Essence"
+            SetFontSize 32
+            SetBackgroundColor Var("Cheap BG Color") 200
+
+################################################################################
+# Delirium                                                                     #
+################################################################################
+Show "Simulacrum"
+    BaseType == "Simulacrum"
+    SetTextColor Var("Delirium Color")
+    SetBorderColor Var("Delirium Color")
+    SetFontSize 40
+    SetBackgroundColor Var("Lofty BG Color")
+    MinimapIcon Medium Blue Star
+    PlayEffect Blue
+    PlayAlertSoundPositional 6 300
+
+Show "Simulacrum Splinter"
+    BaseType == "Simulacrum Splinter"
+    SetTextColor Var("Delirium Color")
+    SetBorderColor Var("Delirium Color")
+
+    Fork "Stack Size"
+        Show "Stack 4"
+            StackSize >= 20
+            SetFontSize 40
+            SetBackgroundColor Var("Lofty BG Color")
+            MinimapIcon Medium Blue Star
+            PlayEffect Blue
+            PlayAlertSoundPositional 6 300
+        Show "Stack 3"
+            StackSize >= 8
+            SetFontSize 32
+            SetBackgroundColor Var("Precious BG Color")
+            MinimapIcon Small Blue Star
+            PlayEffect Blue
+        Show "Stack 2"
+            StackSize >= 2
+            SetFontSize 32
+            SetBackgroundColor Var("Trivial BG Color") 240
+            MinimapIcon Small Blue Star
+            PlayEffect Blue Temp
+        Show "Stack 1"
+            StackSize < 2
+            SetFontSize 32
+            SetBackgroundColor Var("Cheap BG Color") 200
+
+Show "Liquid Emotion"
+    BaseType == "Ancient Potent Liquid Contempt" "Potent Liquid Ferocity" "Potent Liquid Contempt" "Ancient Concentrated Liquid Isolation" "Ancient Potent Liquid Ferocity" "Ancient Potent Liquid Melancholy" "Concentrated Liquid Isolation" "Ancient Liquid Disgust" "Ancient Concentrated Liquid Fear" "Ancient Liquid Despair" "Concentrated Liquid Fear" "Potent Liquid Melancholy" "Concentrated Liquid Suffering" "Ancient Diluted Liquid Guilt" "Liquid Envy" "Ancient Liquid Envy" "Ancient Liquid Paranoia" "Liquid Paranoia" "Liquid Disgust" "Liquid Despair" "Ancient Diluted Liquid Ire" "Diluted Liquid Greed" "Ancient Concentrated Liquid Suffering" "Diluted Liquid Guilt" "Diluted Liquid Ire"
+    SetTextColor Var("Delirium Color")
+    SetBorderColor Var("Delirium Color")
+
+    Fork "Rareness"
+        Show "Sublime"
+            BaseType == "Ancient Potent Liquid Contempt" "Potent Liquid Ferocity" "Potent Liquid Contempt"
+            SetFontSize 45
+            SetBackgroundColor Var("Sublime BG Color")
+            MinimapIcon Large Blue Star
+            PlayEffect Blue
+            PlayAlertSoundPositional 1 300
+        Show "Lofty"
+            BaseType == "Ancient Concentrated Liquid Isolation" "Ancient Potent Liquid Ferocity" "Ancient Potent Liquid Melancholy" "Concentrated Liquid Isolation" "Ancient Liquid Disgust"
+            SetFontSize 40
+            SetBackgroundColor Var("Lofty BG Color")
+            MinimapIcon Medium Blue Star
+            PlayEffect Blue
+            PlayAlertSoundPositional 6 300
+        Show "Precious"
+            BaseType == "Ancient Concentrated Liquid Fear" "Ancient Liquid Despair"
+            SetFontSize 32
+            SetBackgroundColor Var("Precious BG Color")
+            MinimapIcon Small Blue Star
+            PlayEffect Blue
+        Show "Trivial"
+            BaseType == "Concentrated Liquid Fear" "Potent Liquid Melancholy" "Concentrated Liquid Suffering"
+            SetFontSize 32
+            SetBackgroundColor Var("Trivial BG Color") 240
+            MinimapIcon Small Blue Star
+            PlayEffect Blue Temp
+        Show "Cheap"
+            BaseType == "Ancient Diluted Liquid Guilt" "Liquid Envy" "Ancient Liquid Envy" "Ancient Liquid Paranoia" "Liquid Paranoia" "Liquid Disgust" "Liquid Despair" "Ancient Diluted Liquid Ire" "Diluted Liquid Greed" "Ancient Concentrated Liquid Suffering" "Diluted Liquid Guilt" "Diluted Liquid Ire"
+            SetFontSize 32
+            SetBackgroundColor Var("Cheap BG Color") 200
+
+################################################################################
+# Expedition                                                                   #
+################################################################################
+Show "Expedition Logbook"
+    Class "Expedition Logbook"
+    SetTextColor Var("Expedition Color")
+    SetBorderColor Var("Expedition Color")
+    SetFontSize 40
+    SetBackgroundColor Var("Lofty BG Color")
+    MinimapIcon Medium Blue Star
+    PlayEffect Blue
+    PlayAlertSoundPositional 6 300
+
+Show "Expedition Currency"
+    BaseType "Exotic Coinage" "Sun Artifact" "Broken Circle Artifact" "Order Artifact" "Black Scythe Artifact"
+    SetTextColor Var("Expedition Color")
+    SetBorderColor Var("Expedition Color")
+    SetFontSize 32
+    SetBackgroundColor Var("Precious BG Color")
+    MinimapIcon Small Blue Star
+    PlayEffect Blue
+
+Show "Saga"
+    BaseType == "Aldur's Saga" "Uhtred's Saga" "Medved's Saga" "Vorana's Saga" "Olroth's Saga"
+    SetTextColor Var("Expedition Color")
+    SetBorderColor Var("Expedition Color")
+
+    Fork "Rareness"
+        Show "Sublime"
+            BaseType == "Aldur's Saga"
+            SetFontSize 45
+            SetBackgroundColor Var("Sublime BG Color")
+            MinimapIcon Large Blue Star
+            PlayEffect Blue
+            PlayAlertSoundPositional 1 300
+        Show "Lofty"
+            BaseType == "Uhtred's Saga"
+            SetFontSize 40
+            SetBackgroundColor Var("Lofty BG Color")
+            MinimapIcon Medium Blue Star
+            PlayEffect Blue
+            PlayAlertSoundPositional 6 300
+        Show "Precious"
+            BaseType == "Medved's Saga" "Vorana's Saga" "Olroth's Saga"
+            SetFontSize 32
+            SetBackgroundColor Var("Precious BG Color")
+            MinimapIcon Small Blue Star
+            PlayEffect Blue
+
+Show "Thaumaturgic Flux"
+    BaseType "Thaumaturgic Flux"
+    SetTextColor Var("Expedition Color")
+    SetBorderColor Var("Expedition Color")
+    SetFontSize 45
+    SetBackgroundColor Var("Sublime BG Color")
+    MinimapIcon Large Blue Star
+    PlayEffect Blue
+    PlayAlertSoundPositional 1 300
+
+Show "Flux"
+    BaseType == "Perfect Flux" "Void Flux" "Crackling Flux" "Chilling Flux" "Blazing Flux"
+    SetTextColor Var("Expedition Color")
+    SetBorderColor Var("Expedition Color")
+    SetFontSize 45
+    SetBackgroundColor Var("Sublime BG Color")
+    MinimapIcon Large Blue Star
+    PlayEffect Blue
+    PlayAlertSoundPositional 1 300
+
+Show "Verisium"
+    BaseType == "Verisium"
+    SetTextColor Var("Expedition Color")
+    SetBorderColor Var("Expedition Color")
+
+    Fork "Stack Size"
+        Show "Stack 4"
+            StackSize >= 1000
+            SetFontSize 40
+            SetBackgroundColor Var("Lofty BG Color")
+            MinimapIcon Medium Blue Star
+            PlayEffect Blue
+            PlayAlertSoundPositional 6 300
+        Show "Stack 3"
+            StackSize >= 150
+            SetFontSize 32
+            SetBackgroundColor Var("Precious BG Color")
+            MinimapIcon Small Blue Star
+            PlayEffect Blue
+        Show "Stack 2"
+            StackSize >= 30
+            SetFontSize 32
+            SetBackgroundColor Var("Trivial BG Color") 240
+            MinimapIcon Small Blue Star
+            PlayEffect Blue Temp
+        Show "Stack 1"
+            StackSize < 30
+            SetFontSize 32
+            SetBackgroundColor Var("Cheap BG Color") 200
+
+################################################################################
+# Breach                                                                       #
+################################################################################
+Show "Breachstone"
+    BaseType == "Breachstone"
+    SetTextColor Var("Breach Color")
+    SetBorderColor Var("Breach Color")
+    SetFontSize 45
+    SetBackgroundColor Var("Sublime BG Color")
+    MinimapIcon Large Brown Star
+    PlayEffect Brown
+    PlayAlertSoundPositional 1 300
+
+Show "Breach Splinter"
+    BaseType == "Breach Splinter"
+    SetTextColor Var("Breach Color")
+    SetBorderColor Var("Breach Color")
+
+    Fork "Stack Size"
+        Show "Stack 4"
+            StackSize >= 20
+            SetFontSize 40
+            SetBackgroundColor Var("Lofty BG Color")
+            MinimapIcon Medium Brown Star
+            PlayEffect Brown
+            PlayAlertSoundPositional 6 300
+        Show "Stack 3"
+            StackSize >= 8
+            SetFontSize 32
+            SetBackgroundColor Var("Precious BG Color")
+            MinimapIcon Small Brown Star
+            PlayEffect Brown
+        Show "Stack 2"
+            StackSize >= 2
+            SetFontSize 32
+            SetBackgroundColor Var("Trivial BG Color") 240
+            MinimapIcon Small Brown Star
+            PlayEffect Brown Temp
+        Show "Stack 1"
+            StackSize < 2
+            SetFontSize 32
+            SetBackgroundColor Var("Cheap BG Color") 200
+
+Show "Catalyst"
+    BaseType == "Refined Sibilant Catalyst" "Refined Reaver Catalyst" "Refined Necrotic Catalyst" "Refined Neural Catalyst" "Refined Tul's Catalyst" "Refined Chayula's Catalyst" "Refined Carapace Catalyst" "Refined Xoph's Catalyst" "Refined Esh's Catalyst" "Necrotic Catalyst" "Refined Skittering Catalyst" "Refined Adaptive Catalyst" "Refined Uul-Netol's Catalyst" "Chayula's Catalyst" "Sibilant Catalyst" "Refined Flesh Catalyst" "Reaver Catalyst" "Tul's Catalyst" "Xoph's Catalyst" "Flesh Catalyst" "Neural Catalyst" "Uul-Netol's Catalyst" "Esh's Catalyst" "Skittering Catalyst" "Carapace Catalyst" "Adaptive Catalyst"
+    SetTextColor Var("Breach Color")
+    SetBorderColor Var("Breach Color")
+
+    Fork "Rareness"
+        Show "Sublime"
+            BaseType == "Refined Sibilant Catalyst" "Refined Reaver Catalyst"
+            SetFontSize 45
+            SetBackgroundColor Var("Sublime BG Color")
+            MinimapIcon Large Brown Star
+            PlayEffect Brown
+            PlayAlertSoundPositional 1 300
+        Show "Lofty"
+            BaseType == "Refined Necrotic Catalyst" "Refined Neural Catalyst" "Refined Tul's Catalyst" "Refined Chayula's Catalyst" "Refined Carapace Catalyst"
+            SetFontSize 40
+            SetBackgroundColor Var("Lofty BG Color")
+            MinimapIcon Medium Brown Star
+            PlayEffect Brown
+            PlayAlertSoundPositional 6 300
+        Show "Precious"
+            BaseType == "Refined Xoph's Catalyst" "Refined Esh's Catalyst" "Necrotic Catalyst" "Refined Skittering Catalyst"
+            SetFontSize 32
+            SetBackgroundColor Var("Precious BG Color")
+            MinimapIcon Small Brown Star
+            PlayEffect Brown
+        Show "Trivial"
+            BaseType == "Refined Adaptive Catalyst" "Refined Uul-Netol's Catalyst" "Chayula's Catalyst" "Sibilant Catalyst" "Refined Flesh Catalyst" "Reaver Catalyst" "Tul's Catalyst"
+            SetFontSize 32
+            SetBackgroundColor Var("Trivial BG Color") 240
+            MinimapIcon Small Brown Star
+            PlayEffect Brown Temp
+        Show "Cheap"
+            BaseType == "Xoph's Catalyst" "Flesh Catalyst" "Neural Catalyst" "Uul-Netol's Catalyst" "Esh's Catalyst" "Skittering Catalyst" "Carapace Catalyst" "Adaptive Catalyst"
+            SetFontSize 32
+            SetBackgroundColor Var("Cheap BG Color") 200
+
+################################################################################
+# Abyss                                                                        #
+################################################################################
+Show "Preserved Bone"
+    BaseType == "Altered Collarbone" "Ancient Jawbone" "Kurgal's Gaze" "Ancient Collarbone" "Preserved Cranium" "Tecrod's Gaze" "Ulaman's Gaze" "Ancient Rib" "Amanamu's Gaze" "Preserved Vertebrae" "Preserved Collarbone" "Gnawed Jawbone" "Gnawed Collarbone" "Preserved Jawbone" "Preserved Rib" "Gnawed Rib"
+    SetTextColor Var("Abyss Color")
+    SetBorderColor Var("Abyss Color")
+
+    Fork "Rareness"
+        Show "Sublime"
+            BaseType == "Altered Collarbone" "Ancient Jawbone" "Kurgal's Gaze" "Ancient Collarbone" "Preserved Cranium" "Tecrod's Gaze" "Ulaman's Gaze"
+            SetFontSize 45
+            SetBackgroundColor Var("Sublime BG Color")
+            MinimapIcon Large Green Star
+            PlayEffect Green
+            PlayAlertSoundPositional 1 300
+        Show "Lofty"
+            BaseType == "Ancient Rib" "Amanamu's Gaze"
+            SetFontSize 40
+            SetBackgroundColor Var("Lofty BG Color")
+            MinimapIcon Medium Green Star
+            PlayEffect Green
+            PlayAlertSoundPositional 6 300
+        Show "Trivial"
+            BaseType == "Preserved Vertebrae"
+            SetFontSize 32
+            SetBackgroundColor Var("Trivial BG Color") 240
+            MinimapIcon Small Green Star
+            PlayEffect Green Temp
+        Show "Cheap"
+            BaseType == "Preserved Collarbone" "Gnawed Jawbone" "Gnawed Collarbone" "Preserved Jawbone" "Preserved Rib" "Gnawed Rib"
+            SetFontSize 32
+            SetBackgroundColor Var("Cheap BG Color") 200
+
+################################################################################
+# Aldur                                                                        #
+################################################################################
+Show "Alloy"
+    BaseType == "Celestial Alloy" "The Runebinder's Alloy" "Transcendent Alloy" "Runic Alloy" "Adaptive Alloy" "Mystic Alloy" "Expansive Alloy" "Sovereign Alloy" "Prismatic Alloy" "The Runefather's Alloy" "Swift Alloy" "Protective Alloy" "Cyclonic Alloy"
+    SetTextColor Var("Aldur Color")
+    SetBorderColor Var("Aldur Color")
+
+    Fork "Rareness"
+        Show "Sublime"
+            BaseType == "Celestial Alloy" "The Runebinder's Alloy"
+            SetFontSize 45
+            SetBackgroundColor Var("Sublime BG Color")
+            MinimapIcon Large Pink Star
+            PlayEffect Pink
+            PlayAlertSoundPositional 1 300
+        Show "Lofty"
+            BaseType == "Transcendent Alloy" "Runic Alloy"
+            SetFontSize 40
+            SetBackgroundColor Var("Lofty BG Color")
+            MinimapIcon Medium Pink Star
+            PlayEffect Pink
+            PlayAlertSoundPositional 6 300
+        Show "Precious"
+            BaseType == "Adaptive Alloy" "Mystic Alloy" "Expansive Alloy" "Sovereign Alloy"
+            SetFontSize 32
+            SetBackgroundColor Var("Precious BG Color")
+            MinimapIcon Small Pink Star
+            PlayEffect Pink
+        Show "Trivial"
+            BaseType == "Prismatic Alloy" "The Runefather's Alloy" "Swift Alloy" "Protective Alloy"
+            SetFontSize 32
+            SetBackgroundColor Var("Trivial BG Color") 240
+            MinimapIcon Small Pink Star
+            PlayEffect Pink Temp
+        Show "Cheap"
+            BaseType == "Cyclonic Alloy"
+            SetFontSize 32
+            SetBackgroundColor Var("Cheap BG Color") 200
+
+################################################################################
+# Waystone                                                                     #
+################################################################################
+Show "Waystone"
+    BaseType "Waystone"
+    SetTextColor Var("Waystone Color")
+    SetBorderColor Var("Waystone Color")
+
+    Fork "Tier"
+        Show "Red"
+            WaystoneTier >= 11
+            SetFontSize 40
+            SetBackgroundColor Var("Lofty BG Color")
+            MinimapIcon Medium White Hexagon
+            PlayEffect White
+            PlayAlertSoundPositional 6 300
+        Show "Yellow"
+            WaystoneTier >= 6
+            SetFontSize 32
+            SetBackgroundColor Var("Precious BG Color")
+            MinimapIcon Small White Hexagon
+            PlayEffect White
+        Show "White"
+            WaystoneTier < 6
+            SetFontSize 32
+            SetBackgroundColor Var("Trivial BG Color") 240
+            MinimapIcon Small White Hexagon
+            PlayEffect White Temp
+    Mixin "Tier Upgrade"
+        Show "T16"
+            WaystoneTier >= 16
+            AreaLevel < 80
+            SetBorderColor Var("Waystone Upgrade Color")
+        Show "T15"
+            WaystoneTier = 15
+            AreaLevel < 79
+            SetBorderColor Var("Waystone Upgrade Color")
+        Show "T14"
+            WaystoneTier = 14
+            AreaLevel < 78
+            SetBorderColor Var("Waystone Upgrade Color")
+        Show "T13"
+            WaystoneTier = 13
+            AreaLevel < 76
+            SetBorderColor Var("Waystone Upgrade Color")
+        Show "T12"
+            WaystoneTier = 12
+            AreaLevel < 75
+            SetBorderColor Var("Waystone Upgrade Color")
+        Show "T11"
+            WaystoneTier = 11
+            AreaLevel < 74
+            SetBorderColor Var("Waystone Upgrade Color")
+        Show "T10"
+            WaystoneTier = 10
+            AreaLevel < 73
+            SetBorderColor Var("Waystone Upgrade Color")
+        Show "T9"
+            WaystoneTier = 9
+            AreaLevel < 72
+            SetBorderColor Var("Waystone Upgrade Color")
+        Show "T8"
+            WaystoneTier = 8
+            AreaLevel < 72
+            SetBorderColor Var("Waystone Upgrade Color")
+        Show "T7"
+            WaystoneTier = 7
+            AreaLevel < 71
+            SetBorderColor Var("Waystone Upgrade Color")
+        Show "T6"
+            WaystoneTier = 6
+            AreaLevel < 70
+            SetBorderColor Var("Waystone Upgrade Color")
+        Show "T5"
+            WaystoneTier = 5
+            AreaLevel < 69
+            SetBorderColor Var("Waystone Upgrade Color")
+        Show "T4"
+            WaystoneTier = 4
+            AreaLevel < 68
+            SetBorderColor Var("Waystone Upgrade Color")
+        Show "T3"
+            WaystoneTier = 3
+            AreaLevel < 67
+            SetBorderColor Var("Waystone Upgrade Color")
+        Show "T2"
+            WaystoneTier = 2
+            AreaLevel < 66
+            SetBorderColor Var("Waystone Upgrade Color")
+        Show "T1"
+            WaystoneTier = 1
+            AreaLevel < 65
+            SetBorderColor Var("Waystone Upgrade Color")
+
+    Mixin "Enchanted"
+        Show "Enchanted High"
+            AnyEnchantment True
+            WaystoneTier >= 14
+            SetTextColor Var("Enchanted Color")
+            SetBorderColor Var("Enchanted Color")
+            SetFontSize 45
+            SetBackgroundColor Var("Sublime BG Color")
+            MinimapIcon Large White Hexagon
+            PlayEffect White
+            PlayAlertSoundPositional 1 300
+        Show "Enchanted"
+            AnyEnchantment True
+            WaystoneTier <= 13
+            SetTextColor Var("Enchanted Color")
+            SetBorderColor Var("Enchanted Color")
+            SetFontSize 40
+            SetBackgroundColor Var("Lofty BG Color")
+            MinimapIcon Medium White Hexagon
+            PlayEffect White
+            PlayAlertSoundPositional 6 300
+    Mixin "Corrupted"
+        Show "Corrupted High"
+            Corrupted True
+            HasExplicitMod >= 7 "a" "o" "e" "u" "i" "y"
+            WaystoneTier >= 14
+            SetTextColor Var("Corrupted Color")
+            SetBorderColor Var("Corrupted Color")
+            SetFontSize 45
+            SetBackgroundColor Var("Sublime BG Color")
+            MinimapIcon Large White Hexagon
+            PlayEffect White
+            PlayAlertSoundPositional 1 300
+        Show "Corrupted"
+            Corrupted True
+            HasExplicitMod >= 7 "a" "o" "e" "u" "i" "y"
+            WaystoneTier <= 13
+            SetTextColor Var("Corrupted Color")
+            SetBorderColor Var("Corrupted Color")
+            SetFontSize 40
+            SetBackgroundColor Var("Lofty BG Color")
+            MinimapIcon Medium White Hexagon
+            PlayEffect White
+            PlayAlertSoundPositional 6 300
+################################################################################
+# Trial of the Sekhemas                                                        #
+################################################################################
+Show "Gold Key, Silver Key, Bronze Key"
+    BaseType "Gold Key" "Silver Key" "Bronze Key"
+    SetTextColor Var("Trial Color")
+    SetBorderColor Var("Trial Color")
+    SetFontSize 40
+    SetBackgroundColor Var("Lofty BG Color")
+    MinimapIcon Medium Brown Cross
+    PlayEffect Brown
+    PlayAlertSoundPositional 6 300
+
+Show "Relic"
+    Class "Relic"
+    SetTextColor Var("Trial Color")
+    SetBorderColor Var("Trial Color")
+    SetFontSize 32
+    SetBackgroundColor Var("Cheap BG Color") 200
+
+################################################################################
+# The Trial of Chaos                                                           #
+################################################################################
+Show "Soul Core"
+    BaseType == "Raven-Touched Shard" "Atziri's Soul Core of Devotion" "Guatelitzi's Thesis" "Jiquani's Thesis" "Citaqualotl's Thesis" "Atziri's Soul Core of Vitality" "Opiloti's Soul Core of Assault" "Xopec's Soul Core of Power" "Quipolatl's Thesis" "Jiquani's Soul Core of Rippling" "Jiquani's Soul Core of Munitions" "Atziri's Soul Core of Alacrity" "Jiquani's Soul Core of Malediction" "Jiquani's Soul Core of Severing" "Jiquani's Soul Core of Thundering" "Atziri's Soul Core of Inoculation" "Jiquani's Soul Core of Quaking" "Tacati's Soul Core of Affliction" "Soul Core of Cholotl" "Guatelitzi's Soul Core of Endurance" "Jiquani's Soul Core of Radiance" "Soul Core of Zantipi" "Zalatl's Soul Core of Insulation" "Jiquani's Soul Core of Squalls" "Soul Core of Azcapa" "Soul Core of Ticaba" "Jiquani's Soul Core of Rallying" "Quipolatl's Soul Core of Flow" "Soul Core of Quipolatl" "Atmohua's Soul Core of Retreat" "Estazunti's Soul Core of Convalescence" "Soul Core of Atmohua" "Tzamoto's Soul Core of Ferocity" "Xipocado's Soul Core of Dominion" "Hayoxi's Soul Core of Heatproofing" "Soul Core of Zalatl" "Topotante's Soul Core of Dampening" "Soul Core of Jiquani" "Soul Core of Tzamoto" "Soul Core of Citaqualotl" "Cholotl's Soul Core of War" "Citaqualotl's Soul Core of Foulness" "Jiquani's Soul Core of Abundance" "Soul Core of Opiloti" "Soul Core of Puhuarte" "Soul Core of Topotante" "Uromoti's Soul Core of Attenuation" "Jiquani's Soul Core of Targeting" "Soul Core of Tacati"
+    SetTextColor Var("Trial Color")
+    SetBorderColor Var("Trial Color")
+
+    Fork "Rareness"
+        Show "Sublime"
+            BaseType == "Raven-Touched Shard" "Atziri's Soul Core of Devotion" "Guatelitzi's Thesis" "Jiquani's Thesis" "Citaqualotl's Thesis" "Atziri's Soul Core of Vitality" "Opiloti's Soul Core of Assault" "Xopec's Soul Core of Power" "Quipolatl's Thesis" "Jiquani's Soul Core of Rippling" "Jiquani's Soul Core of Munitions" "Atziri's Soul Core of Alacrity" "Jiquani's Soul Core of Malediction" "Jiquani's Soul Core of Severing" "Jiquani's Soul Core of Thundering" "Atziri's Soul Core of Inoculation" "Jiquani's Soul Core of Quaking" "Tacati's Soul Core of Affliction" "Soul Core of Cholotl" "Guatelitzi's Soul Core of Endurance" "Jiquani's Soul Core of Radiance" "Soul Core of Zantipi" "Zalatl's Soul Core of Insulation" "Jiquani's Soul Core of Squalls" "Soul Core of Azcapa" "Soul Core of Ticaba" "Jiquani's Soul Core of Rallying"
+            SetFontSize 45
+            SetBackgroundColor Var("Sublime BG Color")
+            MinimapIcon Large Brown Cross
+            PlayEffect Brown
+            PlayAlertSoundPositional 1 300
+        Show "Lofty"
+            BaseType == "Quipolatl's Soul Core of Flow" "Soul Core of Quipolatl" "Atmohua's Soul Core of Retreat" "Estazunti's Soul Core of Convalescence" "Soul Core of Atmohua" "Tzamoto's Soul Core of Ferocity" "Xipocado's Soul Core of Dominion" "Hayoxi's Soul Core of Heatproofing" "Soul Core of Zalatl" "Topotante's Soul Core of Dampening" "Soul Core of Jiquani" "Soul Core of Tzamoto" "Soul Core of Citaqualotl" "Cholotl's Soul Core of War"
+            SetFontSize 40
+            SetBackgroundColor Var("Lofty BG Color")
+            MinimapIcon Medium Brown Cross
+            PlayEffect Brown
+            PlayAlertSoundPositional 6 300
+        Show "Precious"
+            BaseType == "Citaqualotl's Soul Core of Foulness" "Jiquani's Soul Core of Abundance" "Soul Core of Opiloti" "Soul Core of Puhuarte" "Soul Core of Topotante" "Uromoti's Soul Core of Attenuation"
+            SetFontSize 32
+            SetBackgroundColor Var("Precious BG Color")
+            MinimapIcon Small Brown Cross
+            PlayEffect Brown
+        Show "Trivial"
+            BaseType == "Jiquani's Soul Core of Targeting"
+            SetFontSize 32
+            SetBackgroundColor Var("Trivial BG Color") 240
+            MinimapIcon Small Brown Cross
+            PlayEffect Brown Temp
+        Show "Cheap"
+            BaseType == "Soul Core of Tacati"
+            SetFontSize 32
+            SetBackgroundColor Var("Cheap BG Color") 200
+
+################################################################################
+# Currency                                                                     #
+################################################################################
+Show "Currency"
+    Class "Currency"
+    SetTextColor Var("Currency Color")
+    SetBorderColor Var("Currency Color")
+
+    Fork "Rareness"
+        Show "Sublime"
+            BaseType == "Mirror of Kalandra" "Hinekora's Lock" "Architect's Orb" "Perfect Chaos Orb" "Vaal Catalysing Infuser" "Fracturing Orb" "Perfect Exalted Orb" "Crystallised Corruption" "Vaal Cultivation Orb" "Orb of Extraction" "Kopec's Orb of Sacrifice" "Core Destabiliser" "Vaal Armourer's Infuser" "Perfect Jeweller's Orb" "Divine Orb"
+            SetFontSize 45
+            SetBackgroundColor Var("Sublime BG Color")
+            MinimapIcon Large Red Circle
+            PlayEffect Red
+            CustomAlertSoundOptional "./Sounds/SublimeCurrency.wav" 300
+        Show "Lofty"
+            BaseType == "Vaal Blacksmith's Infuser" "Ancient Infuser" "Orb of Annulment" "Greater Chaos Orb" "Perfect Orb of Augmentation" "Cryptic Key" "Yaomac's Orb of Sacrifice" "Chaos Orb" "Kamasa's Orb of Sacrifice" "Glassblower's Bauble" "Orb of Chance" "Greater Exalted Orb" "Blacksmith's Whetstone" "Greater Regal Orb" "Perfect Regal Orb" "Gemcutter's Prism" "Arcanist's Etcher"
+            SetFontSize 40
+            SetBackgroundColor Var("Lofty BG Color")
+            MinimapIcon Medium Yellow Circle
+            PlayEffect Yellow
+            CustomAlertSoundOptional "./Sounds/LoftyCurrency.wav" 300
+        Show "Precious Stack"
+            BaseType == "Perfect Orb of Transmutation" "Yugul's Orb of Sacrifice" "Greater Jeweller's Orb" "Vaal Orb" "Artificer's Orb" "Armourer's Scrap"
+            StackSize >= 5
+            SetFontSize 40
+            SetBackgroundColor Var("Lofty BG Color")
+            MinimapIcon Medium Yellow Circle
+            PlayEffect Yellow
+            CustomAlertSoundOptional "./Sounds/LoftyCurrency.wav" 300
+        Show "Precious"
+            BaseType == "Perfect Orb of Transmutation" "Yugul's Orb of Sacrifice" "Greater Jeweller's Orb" "Vaal Orb" "Artificer's Orb" "Armourer's Scrap"
+            SetFontSize 32
+            SetBackgroundColor Var("Precious BG Color")
+            MinimapIcon Small White Circle
+            PlayEffect White
+            CustomAlertSoundOptional "./Sounds/PreciousCurrency.wav" 300
+        Show "Trivial Stack"
+            BaseType == "Orb of Alchemy" "Regal Orb" "Greater Orb of Augmentation" "Vaal Arcanist's Infuser" "Exalted Orb" "Greater Orb of Transmutation" "Orb of Augmentation" "Lesser Jeweller's Orb"
+            StackSize >= 5
+            SetFontSize 32
+            SetBackgroundColor Var("Precious BG Color")
+            MinimapIcon Small White Circle
+            PlayEffect White
+            CustomAlertSoundOptional "./Sounds/PreciousCurrency.wav" 300
+        Show "Trivial"
+            BaseType == "Orb of Alchemy" "Regal Orb" "Greater Orb of Augmentation" "Vaal Arcanist's Infuser" "Exalted Orb" "Greater Orb of Transmutation" "Orb of Augmentation" "Lesser Jeweller's Orb"
+            SetFontSize 32
+            SetBackgroundColor Var("Trivial BG Color") 240
+            MinimapIcon Small Grey Circle
+            PlayEffect Grey Temp
+        Show "Cheap Stack"
+            BaseType == "Orb of Transmutation" "Scroll of Wisdom"
+            StackSize >= 10
+            SetFontSize 32
+            SetBackgroundColor Var("Trivial BG Color") 240
+            MinimapIcon Small Grey Circle
+            PlayEffect Grey Temp
+        Unset "Cheap"
+            BaseType == "Orb of Transmutation" "Scroll of Wisdom"
+
+            Fork "AreaLevel"
+                Hide "Very High"
+                    AreaLevel >= 74
+                    SetFontSize 18
+                Hide "High"
+                    AreaLevel >= 64
+                    SetFontSize 18
+                Show "Middle"
+                    AreaLevel >= 45
+                    SetFontSize 32
+                    SetBackgroundColor Var("Cheap BG Color") 200
+                Show "Low"
+                    AreaLevel < 45
+                    SetFontSize 32
+                    SetBackgroundColor Var("Cheap BG Color") 200
+
+################################################################################
+# Quest Item                                                                   #
+################################################################################
+Show "Quest"
+    Class "Quest Items"
+    SetTextColor Var("Quest Item Color")
+    SetBorderColor Var("Quest Item Color")
+    SetFontSize 45
+    SetBackgroundColor Var("Sublime BG Color")
+    MinimapIcon Large Green Square
+    PlayEffect Green
+    PlayAlertSoundPositional 1 300
+
+################################################################################
+# Error                                                                        #
+################################################################################
+Show "Error"
+    SetTextColor 255 0 0
+    SetBorderColor 255 0 0
+    SetFontSize 45
+    MinimapIcon Large Red Star
+    PlayEffect Red
+    CustomAlertSoundOptional "./Sounds/Error.wav" 300

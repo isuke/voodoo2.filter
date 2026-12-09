@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Equipments",
+    "items": [
+      "#Weapons",
+      "#Gears",
+      "#Accessories"
+    ]
+  },
+  {
+    "name": "Weapons",
+    "items": [
+      "#One Hand Weapons",
+      "#Two Hand Weapons"
+    ]
+  },
+  {
+    "name": "One Hand Weapons",
+    "items": [
+      "Claw",
+      "Dagger",
+      "Flail",
+      "One Hand Axe",
+      "One Hand Mace",
+      "One Hand Sword",
+      "Spear",
+      "Sceptre",
+      "Wand"
+    ]
+  },
+  {
+    "name": "Two Hand Weapons",
+    "items": [
+      "Two Hand Axe",
+      "Two Hand Mace",
+      "Two Hand Sword",
+      "Bow",
+      "Crossbow",
+      "Quarterstaff",
+      "Staff",
+      "Talisman",
+      "Trap"
+    ]
+  },
+  {
+    "name": "Gears",
+    "items": [
+      "Body Armours",
+      "Boot",
+      "Buckler",
+      "Focus",
+      "Glove",
+      "Helmet",
+      "Quiver",
+      "Shield"
+    ]
+  },
+  {
+    "name": "Jewelries",
+    "items": [
+      "Amulets",
+      "Rings"
+    ]
+  },
+  {
+    "name": "Accessories",
+    "items": [
+      "#Jewelries",
+      "Belts"
+    ]
+  }
+]

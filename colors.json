@@ -1,0 +1,154 @@
+[
+  {
+    "name": "Augment Color",
+    "hex": "#20c1e9"
+  },
+  {
+    "name": "Omen Color",
+    "hex": "#e99520"
+  },
+  {
+    "name": "Fragment Color",
+    "hex": "#c8c8c8"
+  },
+  {
+    "name": "Normal Item Color",
+    "hex": "#c8c8c8"
+  },
+  {
+    "name": "Magic Item Color",
+    "hex": "#8888ff"
+  },
+  {
+    "name": "Rare Item Color",
+    "hex": "#ffff77"
+  },
+  {
+    "name": "Unique Item Color",
+    "hex": "#af6025"
+  },
+  {
+    "name": "Gem Color",
+    "hex": "#1ba29b"
+  },
+  {
+    "name": "Currency Color",
+    "hex": "#8d8b4f"
+  },
+  {
+    "name": "Quest Item Color",
+    "hex": "#4ae63a"
+  },
+  {
+    "name": "Flask Color",
+    "hex": "#9f3ccd"
+  },
+  {
+    "name": "Waystone Color",
+    "hex": "#ffffff"
+  },
+  {
+    "name": "Waystone Upgrade Color",
+    "hex": "#dc3200"
+  },
+  {
+    "name": "Jewel Color",
+    "hex": "#22d99e"
+  },
+  {
+    "name": "Jewelry Color",
+    "hex": "#48d435"
+  },
+  {
+    "name": "Gold Color",
+    "hex": "#a9aa4b"
+  },
+  {
+    "name": "Charm Color",
+    "hex": "#22d99e"
+  },
+  {
+    "name": "Tablet Color",
+    "hex": "#51f0ed"
+  },
+  {
+    "name": "Essence Color",
+    "hex": "#5670d1"
+  },
+  {
+    "name": "Delirium Color",
+    "hex": "#8a9cff"
+  },
+  {
+    "name": "Expedition Color",
+    "hex": "#76b3fc"
+  },
+  {
+    "name": "Breach Color",
+    "hex": "#4800ad"
+  },
+  {
+    "name": "Abyss Color",
+    "hex": "#6fbf73"
+  },
+  {
+    "name": "Aldur Color",
+    "hex": "#d0a0d0"
+  },
+  {
+    "name": "Trial Color",
+    "hex": "#ffd700"
+  },
+  {
+    "name": "Sublime BG Color",
+    "hex": "#ffffff"
+  },
+  {
+    "name": "Lofty BG Color",
+    "hex": "#a2a2a2"
+  },
+  {
+    "name": "Precious BG Color",
+    "hex": "#444444"
+  },
+  {
+    "name": "Trivial BG Color",
+    "hex": "#252525"
+  },
+  {
+    "name": "Cheap BG Color",
+    "hex": "#000000"
+  },
+  {
+    "name": "Tier4 Color",
+    "hex": "#00fa9a"
+  },
+  {
+    "name": "Tier3 Color",
+    "hex": "#99e000"
+  },
+  {
+    "name": "High ItemLevel BG Color",
+    "hex": "#a89494"
+  },
+  {
+    "name": "Middle ItemLevel BG Color",
+    "hex": "#303030"
+  },
+  {
+    "name": "Salvage Color",
+    "hex": "#707000"
+  },
+  {
+    "name": "Has Quality Accessory Color",
+    "hex": "#6a00ff"
+  },
+  {
+    "name": "Corrupted Color",
+    "hex": "#d20000"
+  },
+  {
+    "name": "Enchanted Color",
+    "hex": "#b8daf2"
+  }
+]
