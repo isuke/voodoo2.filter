@@ -1,0 +1,11 @@
+{
+  "name": "voodoo2-filter",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "compile": "node scripts/compile.js"
+  },
+  "dependencies": {
+    "advanced-poe-filter": "^1.1.0"
+  }
+}
