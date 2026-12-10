@@ -244,23 +244,33 @@ AreaLevel 65 未満では、Rare はすべて表示し、Magic・Normal は Jewe
 
 ### 特別な状態(Equipment・Unique・Jewel 共通)
 
-汚染・ミラー・エンチャントは Border Color で示す。後に書いた Mixin ほど優先される。
+汚染・ミラー・エンチャントは Border Color で示す。1つの Mixin にまとめ、表の上にあるものほど優先する。
 
 | 条件                  | Border Color             | 対象                         |
 |-----------------------|--------------------------|------------------------------|
+| `AnyEnchantment True` | `Var("Enchanted Color")` | Equipment・Unique            |
 | `Corrupted True`      | `Var("Corrupted Color")` | Equipment・Unique・Jewel     |
 | `Mirrored True`       | `Var("Corrupted Color")` | Equipment・Unique            |
-| `AnyEnchantment True` | `Var("Enchanted Color")` | Equipment・Unique            |
+
+Weapon/Gear の Quality・Sockets の Border Color(`Var("Salvage Color")`)は、これらより優先度が低い。
 
 ### 特に良い装備(Weapon/Gear)
 
-汚染されていない(`Corrupted False`)Weapon/Gear のうち、次のものは FontSize `45`、MinimapIcon `Large Red`、PlayEffect `Red`、Sound `PlayAlertSoundPositional 1 300` にする。
+汚染されていない(`Corrupted False`)Weapon/Gear のうち、次のものは Equipment ルールより前の独立したブロックで表示する。
+見た目は FontSize `45`、Border Color `Var("Salvage Color")`、MinimapIcon `Large Red`、PlayEffect `Red`、Sound `PlayAlertSoundPositional 1 300` とし、Text Color だけ Rarity の色にする。
 
 | 条件        | 対象クラス                                                                                   |
 |-------------|----------------------------------------------------------------------------------------------|
 | Quality ≥ 27 | すべて                                                                                       |
 | Sockets ≥ 3  | Body Armours・Bows・Crossbows・Quarterstaves・Staves・Talismans・Two Hand Maces(ソケットが多い装備) |
 | Sockets ≥ 2  | Boots・Bucklers・Foci・Gloves・Helmets・One Hand Maces・Sceptres・Shields・Spears・Wands(ソケットが多い装備) |
+
+## コンパイル結果の大きさ
+
+PoE が読み込めるフィルターは 2,097,152 バイトまで。`Mixin` は Fork の分岐数と掛け算でブロックを増やすので、装備に `Mixin` を足すときは大きさを確認する。
+
+- 非表示にするだけのブロックは `Mixin` のある `Fork` に入れず、独立したブロックにする。
+- 同じアクション(Border Color など)だけを変える `Mixin` は1つにまとめる。
 
 ## NeverSink のリストの更新
 

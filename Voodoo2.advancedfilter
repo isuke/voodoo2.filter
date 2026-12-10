@@ -324,117 +324,41 @@ Show "Unique"
 # Equipment                                                                    #
 ################################################################################
 #
-# Jewelry(Amulet/Ring)
+# Exceptional Weapon/Gear
 #
-Unset "Jewelry"
-    Class "Amulets" "Rings"
-    SetBorderColor Var("Jewelry Color")
+Show "Exceptional Weapon/Gear"
+    Class Var("Weapons") Var("Gears")
+    Corrupted False
+    SetFontSize 45
+    SetBorderColor Var("Salvage Color")
+    MinimapIcon Large Red UpsideDownHouse
+    PlayEffect Red
+    PlayAlertSoundPositional 1 300
 
-    Fork "Rarity"
-        Unset "Rare"
+    Fork "Condition"
+        Show "Over Quality"
+            Quality >= 27
+        Show "Over Sockets Large"
+            Sockets >= 3
+            Class == "Body Armours" "Bows" "Crossbows" "Quarterstaves" "Staves" "Talismans" "Two Hand Maces"
+        Show "Over Sockets Small"
+            Sockets >= 2
+            Class == "Boots" "Bucklers" "Foci" "Gloves" "Helmets" "One Hand Maces" "Sceptres" "Shields" "Spears" "Wands"
+    Mixin "Rarity"
+        Show "Rare"
             Rarity Rare
-            SetFontSize 36
             SetTextColor Var("Rare Item Color")
-
-            Fork "Base Tier"
-                Show "Very Good"
-                    BaseType == "Amethyst Ring" "Breach Ring" "Prismatic Ring" "Solar Amulet"
-                    SetFontSize 42
-                    MinimapIcon Medium Yellow UpsideDownHouse
-                    PlayEffect Yellow
-                Show "Good"
-                    BaseType == "Amber Amulet" "Azure Amulet" "Bloodstone Amulet" "Gold Amulet" "Gold Ring" "Jade Amulet" "Lapis Amulet" "Lunar Amulet" "Pearl Ring" "Plate Belt" "Ruby Ring" "Sapphire Ring" "Stellar Amulet" "Topaz Ring" "Unset Ring" "Utility Belt"
-                    MinimapIcon Small Yellow UpsideDownHouse
-                    PlayEffect Yellow Temp
-                Show "Decent"
-                    BaseType == "Crimson Amulet" "Double Belt" "Emerald Ring" "Fine Belt" "Heavy Belt" "Iron Ring" "Lazuli Ring" "Long Belt" "Rawhide Belt" "Linen Belt" "Mail Belt" "Ornate Belt" "Wide Belt"
-                Show "High Unidentified Tier"
-                    UnidentifiedItemTier >= 2
-                Show "Has Quality"
-                    Quality > 0
-                Hide "Endgame"
-                    AreaLevel >= 65
-                    SetFontSize 18
-                Show "Leveling"
-                    AreaLevel < 65
-        Unset "Magic"
+        Show "Magic"
             Rarity Magic
-            SetFontSize 32
             SetTextColor Var("Magic Item Color")
-
-            Fork "Endgame"
-                Show "High Unidentified Tier"
-                    UnidentifiedItemTier >= 2
-                Show "Has Quality"
-                    Quality > 0
-                Hide "Endgame"
-                    AreaLevel >= 65
-                    SetFontSize 18
-                Show "Leveling"
-                    AreaLevel < 65
-        Unset "Normal"
+        Show "Normal"
             Rarity Normal
-            SetFontSize 32
             SetTextColor Var("Normal Item Color")
-
-            Fork "Endgame"
-                Show "Has Quality"
-                    Quality > 0
-                Hide "Endgame"
-                    AreaLevel >= 65
-                    SetFontSize 18
-                Show "Leveling"
-                    AreaLevel < 65
-    Mixin "Unidentified Item Tier"
-        Show "Tier 4"
-            UnidentifiedItemTier >= 4
-            SetFontSize 42
-            SetTextColor Var("Tier4 Color")
-            SetBorderColor Var("Tier4 Color")
-            MinimapIcon Large Red UpsideDownHouse
-            PlayEffect Red
-        Show "Tier 3"
-            UnidentifiedItemTier = 3
-            SetFontSize 40
-            SetTextColor Var("Tier3 Color")
-            SetBorderColor Var("Tier3 Color")
-            MinimapIcon Medium Yellow UpsideDownHouse
-            PlayEffect Yellow
-        Show "Tier 2"
-            UnidentifiedItemTier = 2
-            MinimapIcon Small White UpsideDownHouse
-            PlayEffect White Temp
-    Mixin "ItemLevel"
-        Show "High ItemLevel"
-            ItemLevel >= 82
-            SetBackgroundColor Var("High ItemLevel BG Color")
-        Show "Middle ItemLevel"
-            ItemLevel >= 75
-            ItemLevel <= 81
-            SetBackgroundColor Var("Middle ItemLevel BG Color")
-    Mixin "Quality"
-        Show "Has Quality"
-            Quality > 0
-            SetTextColor Var("Has Quality Accessory Color")
-            SetBorderColor Var("Has Quality Accessory Color")
-            SetBackgroundColor Var("Lofty BG Color")
-
-    Mixin "Corrupted"
-        Show "Corrupted"
-            Corrupted True
-            SetBorderColor Var("Corrupted Color")
-        Show "Mirrored"
-            Mirrored True
-            SetBorderColor Var("Corrupted Color")
-    Mixin "Enchanted"
-        Show "Enchanted"
-            AnyEnchantment True
-            SetBorderColor Var("Enchanted Color")
 #
-# Belt
+# Jewelry/Belt(Amulet/Ring/Belt)
 #
-Unset "Belts"
-    Class "Belts"
+Unset "Jewelry/Belts"
+    Class Var("Accessories")
     SetBorderColor Var("Jewelry Color")
 
     Fork "Rarity"
@@ -450,20 +374,36 @@ Unset "Belts"
                     MinimapIcon Medium Yellow UpsideDownHouse
                     PlayEffect Yellow
                 Show "Good"
-                    BaseType == "Amber Amulet" "Azure Amulet" "Bloodstone Amulet" "Gold Amulet" "Gold Ring" "Jade Amulet" "Lapis Amulet" "Lunar Amulet" "Pearl Ring" "Plate Belt" "Ruby Ring" "Sapphire Ring" "Stellar Amulet" "Topaz Ring" "Unset Ring" "Utility Belt"
+                    BaseType == "Amber Amulet" "Azure Amulet" "Bloodstone Amulet" "Gold Amulet" "Gold Ring" "Jade Amulet" "Lapis Amulet" "Lunar Amulet" "Pearl Ring" "Ruby Ring" "Sapphire Ring" "Stellar Amulet" "Topaz Ring" "Unset Ring" "Plate Belt" "Utility Belt"
                     MinimapIcon Small Yellow UpsideDownHouse
                     PlayEffect Yellow Temp
                 Show "Decent"
-                    BaseType == "Crimson Amulet" "Double Belt" "Emerald Ring" "Fine Belt" "Heavy Belt" "Iron Ring" "Lazuli Ring" "Long Belt" "Rawhide Belt" "Linen Belt" "Mail Belt" "Ornate Belt" "Wide Belt"
+                    BaseType == "Crimson Amulet" "Emerald Ring" "Iron Ring" "Lazuli Ring" "Double Belt" "Fine Belt" "Heavy Belt" "Long Belt" "Rawhide Belt" "Linen Belt" "Mail Belt" "Ornate Belt" "Wide Belt"
                 Show "High Unidentified Tier"
                     UnidentifiedItemTier >= 2
                 Show "Has Quality"
                     Quality > 0
-                Hide "Endgame"
-                    AreaLevel >= 65
-                    SetFontSize 18
                 Show "Leveling"
                     AreaLevel < 65
+            Mixin "Unidentified Item Tier"
+                Show "Tier 4"
+                    UnidentifiedItemTier >= 4
+                    SetFontSize 42
+                    SetTextColor Var("Tier4 Color")
+                    SetBorderColor Var("Tier4 Color")
+                    MinimapIcon Large Red UpsideDownHouse
+                    PlayEffect Red
+                Show "Tier 3"
+                    UnidentifiedItemTier = 3
+                    SetFontSize 40
+                    SetTextColor Var("Tier3 Color")
+                    SetBorderColor Var("Tier3 Color")
+                    MinimapIcon Medium Yellow UpsideDownHouse
+                    PlayEffect Yellow
+                Show "Tier 2"
+                    UnidentifiedItemTier = 2
+                    MinimapIcon Small White UpsideDownHouse
+                    PlayEffect White Temp
         Unset "Magic"
             Rarity Magic
             SetFontSize 32
@@ -474,11 +414,30 @@ Unset "Belts"
                     UnidentifiedItemTier >= 2
                 Show "Has Quality"
                     Quality > 0
-                Hide "Endgame"
-                    AreaLevel >= 65
-                    SetFontSize 18
+                Show "Leveling Jewelry"
+                    Class == "Amulets" "Rings"
+                    AreaLevel < 65
                 Prop("Magic Equipment Activity") "Leveling"
                     AreaLevel < 65
+            Mixin "Unidentified Item Tier"
+                Show "Tier 4"
+                    UnidentifiedItemTier >= 4
+                    SetFontSize 42
+                    SetTextColor Var("Tier4 Color")
+                    SetBorderColor Var("Tier4 Color")
+                    MinimapIcon Large Red UpsideDownHouse
+                    PlayEffect Red
+                Show "Tier 3"
+                    UnidentifiedItemTier = 3
+                    SetFontSize 40
+                    SetTextColor Var("Tier3 Color")
+                    SetBorderColor Var("Tier3 Color")
+                    MinimapIcon Medium Yellow UpsideDownHouse
+                    PlayEffect Yellow
+                Show "Tier 2"
+                    UnidentifiedItemTier = 2
+                    MinimapIcon Small White UpsideDownHouse
+                    PlayEffect White Temp
         Unset "Normal"
             Rarity Normal
             SetFontSize 32
@@ -487,30 +446,11 @@ Unset "Belts"
             Fork "Endgame"
                 Show "Has Quality"
                     Quality > 0
-                Hide "Endgame"
-                    AreaLevel >= 65
-                    SetFontSize 18
+                Show "Leveling Jewelry"
+                    Class == "Amulets" "Rings"
+                    AreaLevel < 65
                 Prop("Normal Equipment Activity") "Leveling"
                     AreaLevel < 65
-    Mixin "Unidentified Item Tier"
-        Show "Tier 4"
-            UnidentifiedItemTier >= 4
-            SetFontSize 42
-            SetTextColor Var("Tier4 Color")
-            SetBorderColor Var("Tier4 Color")
-            MinimapIcon Large Red UpsideDownHouse
-            PlayEffect Red
-        Show "Tier 3"
-            UnidentifiedItemTier = 3
-            SetFontSize 40
-            SetTextColor Var("Tier3 Color")
-            SetBorderColor Var("Tier3 Color")
-            MinimapIcon Medium Yellow UpsideDownHouse
-            PlayEffect Yellow
-        Show "Tier 2"
-            UnidentifiedItemTier = 2
-            MinimapIcon Small White UpsideDownHouse
-            PlayEffect White Temp
     Mixin "ItemLevel"
         Show "High ItemLevel"
             ItemLevel >= 82
@@ -525,18 +465,16 @@ Unset "Belts"
             SetTextColor Var("Has Quality Accessory Color")
             SetBorderColor Var("Has Quality Accessory Color")
             SetBackgroundColor Var("Lofty BG Color")
-
-    Mixin "Corrupted"
+    Mixin "Special State"
+        Show "Enchanted"
+            AnyEnchantment True
+            SetBorderColor Var("Enchanted Color")
         Show "Corrupted"
             Corrupted True
             SetBorderColor Var("Corrupted Color")
         Show "Mirrored"
             Mirrored True
             SetBorderColor Var("Corrupted Color")
-    Mixin "Enchanted"
-        Show "Enchanted"
-            AnyEnchantment True
-            SetBorderColor Var("Enchanted Color")
 #
 # Weapon/Gear
 #
@@ -567,11 +505,27 @@ Unset "Weapon/Gear"
                     Quality > 0
                 Show "Has Sockets"
                     Sockets > 0
-                Hide "Endgame"
-                    AreaLevel >= 65
-                    SetFontSize 18
                 Show "Leveling"
                     AreaLevel < 65
+            Mixin "Unidentified Item Tier"
+                Show "Tier 4"
+                    UnidentifiedItemTier >= 4
+                    SetFontSize 42
+                    SetTextColor Var("Tier4 Color")
+                    SetBorderColor Var("Tier4 Color")
+                    MinimapIcon Large Red UpsideDownHouse
+                    PlayEffect Red
+                Show "Tier 3"
+                    UnidentifiedItemTier = 3
+                    SetFontSize 40
+                    SetTextColor Var("Tier3 Color")
+                    SetBorderColor Var("Tier3 Color")
+                    MinimapIcon Medium Yellow UpsideDownHouse
+                    PlayEffect Yellow
+                Show "Tier 2"
+                    UnidentifiedItemTier = 2
+                    MinimapIcon Small White UpsideDownHouse
+                    PlayEffect White Temp
         Unset "Magic"
             Rarity Magic
             SetFontSize 32
@@ -584,11 +538,27 @@ Unset "Weapon/Gear"
                     Quality > 0
                 Show "Has Sockets"
                     Sockets > 0
-                Hide "Endgame"
-                    AreaLevel >= 65
-                    SetFontSize 18
                 Prop("Magic Equipment Activity") "Leveling"
                     AreaLevel < 65
+            Mixin "Unidentified Item Tier"
+                Show "Tier 4"
+                    UnidentifiedItemTier >= 4
+                    SetFontSize 42
+                    SetTextColor Var("Tier4 Color")
+                    SetBorderColor Var("Tier4 Color")
+                    MinimapIcon Large Red UpsideDownHouse
+                    PlayEffect Red
+                Show "Tier 3"
+                    UnidentifiedItemTier = 3
+                    SetFontSize 40
+                    SetTextColor Var("Tier3 Color")
+                    SetBorderColor Var("Tier3 Color")
+                    MinimapIcon Medium Yellow UpsideDownHouse
+                    PlayEffect Yellow
+                Show "Tier 2"
+                    UnidentifiedItemTier = 2
+                    MinimapIcon Small White UpsideDownHouse
+                    PlayEffect White Temp
         Unset "Normal"
             Rarity Normal
             SetFontSize 32
@@ -599,30 +569,8 @@ Unset "Weapon/Gear"
                     Quality > 0
                 Show "Has Sockets"
                     Sockets > 0
-                Hide "Endgame"
-                    AreaLevel >= 65
-                    SetFontSize 18
                 Prop("Normal Equipment Activity") "Leveling"
                     AreaLevel < 65
-    Mixin "Unidentified Item Tier"
-        Show "Tier 4"
-            UnidentifiedItemTier >= 4
-            SetFontSize 42
-            SetTextColor Var("Tier4 Color")
-            SetBorderColor Var("Tier4 Color")
-            MinimapIcon Large Red UpsideDownHouse
-            PlayEffect Red
-        Show "Tier 3"
-            UnidentifiedItemTier = 3
-            SetFontSize 40
-            SetTextColor Var("Tier3 Color")
-            SetBorderColor Var("Tier3 Color")
-            MinimapIcon Medium Yellow UpsideDownHouse
-            PlayEffect Yellow
-        Show "Tier 2"
-            UnidentifiedItemTier = 2
-            MinimapIcon Small White UpsideDownHouse
-            PlayEffect White Temp
     Mixin "ItemLevel"
         Show "High ItemLevel"
             ItemLevel >= 82
@@ -631,50 +579,29 @@ Unset "Weapon/Gear"
             ItemLevel >= 75
             ItemLevel <= 81
             SetBackgroundColor Var("Middle ItemLevel BG Color")
-    Mixin "Quality"
-        Show "Has Quality"
-            Quality > 0
-            SetBorderColor Var("Salvage Color")
-    Mixin "Sockets"
-        Show "Has Sockets"
-            Sockets > 0
-            SetBorderColor Var("Salvage Color")
-
-    Mixin "Corrupted"
+    Mixin "Border"
+        Show "Enchanted"
+            AnyEnchantment True
+            SetBorderColor Var("Enchanted Color")
         Show "Corrupted"
             Corrupted True
             SetBorderColor Var("Corrupted Color")
         Show "Mirrored"
             Mirrored True
             SetBorderColor Var("Corrupted Color")
-    Mixin "Enchanted"
-        Show "Enchanted"
-            AnyEnchantment True
-            SetBorderColor Var("Enchanted Color")
-    Mixin "Exceptional"
-        Show "Over Quality"
-            Corrupted False
-            Quality >= 27
-            SetFontSize 45
-            MinimapIcon Large Red UpsideDownHouse
-            PlayEffect Red
-            PlayAlertSoundPositional 1 300
-        Show "Over Sockets Large"
-            Corrupted False
-            Sockets >= 3
-            Class == "Body Armours" "Bows" "Crossbows" "Quarterstaves" "Staves" "Talismans" "Two Hand Maces"
-            SetFontSize 45
-            MinimapIcon Large Red UpsideDownHouse
-            PlayEffect Red
-            PlayAlertSoundPositional 1 300
-        Show "Over Sockets Small"
-            Corrupted False
-            Sockets >= 2
-            Class == "Boots" "Bucklers" "Foci" "Gloves" "Helmets" "One Hand Maces" "Sceptres" "Shields" "Spears" "Wands"
-            SetFontSize 45
-            MinimapIcon Large Red UpsideDownHouse
-            PlayEffect Red
-            PlayAlertSoundPositional 1 300
+        Show "Has Quality"
+            Quality > 0
+            SetBorderColor Var("Salvage Color")
+        Show "Has Sockets"
+            Sockets > 0
+            SetBorderColor Var("Salvage Color")
+#
+# Endgame
+#
+Hide "Endgame Equipment"
+    Class Var("Equipments")
+    AreaLevel >= 65
+    SetFontSize 18
 ################################################################################
 # Flask                                                                        #
 ################################################################################
