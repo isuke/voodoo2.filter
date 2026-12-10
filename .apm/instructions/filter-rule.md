@@ -15,7 +15,7 @@ applyTo: "*"
 | `Voodoo2.advancedfilter` | フィルター本体 |
 | `colors.json` | 色の定義(`{ "name", "hex" }`)。`Var("〇〇 Color")` で参照 |
 | `variables.json` | 装備クラスのグループ(`Equipments` `Weapons` `One Hand Weapons` `Two Hand Weapons` `Gears` `Jewelries` `Accessories`)のみ。`Var("〇〇")` で参照 |
-| `properties.json` | スクリプト(T1/T2/T3)ごとの `Prop(...)` の Show/Hide 値 |
+| `properties.json` | スクリプト(T1〜T4)ごとの `Prop(...)` の Show/Hide 値 |
 | `options.json` | 出力オプション(Hide ブロックにドロップ音無効化を付与) |
 
 ## 書式
@@ -211,7 +211,7 @@ Rare は Base Tier ごとに見た目を上書きする。Base Tier は NeverSin
 - Quality > 0
 - Sockets > 0(Weapon/Gear のみ)
 
-AreaLevel 65 未満では、Rare はすべて表示し、Magic・Normal は Jewelry は表示、Belts・Weapon/Gear は `Prop("Magic Equipment Activity")` / `Prop("Normal Equipment Activity")` に従う。
+AreaLevel 65 未満では、Rare・Magic・Normal とも Jewelry は表示し、Belts・Weapon/Gear は `Prop("Rare Equipment Activity")` / `Prop("Magic Equipment Activity")` / `Prop("Normal Equipment Activity")` に従う。
 
 次に Unidentified Item Tier ごとに FontSize / Text Color / Border Color を上書きする。
 加えて MinimapIcon と PlayEffect も設定する。

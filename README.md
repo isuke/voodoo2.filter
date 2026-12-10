@@ -7,7 +7,7 @@ A personal item filter for Path of Exile 2, written in Advanced Filter format.
 - `Voodoo2.advancedfilter` - filter source
 - `colors.json` - color definitions
 - `variables.json` - equipment class groups
-- `properties.json` - per-script (T1/T2/T3) Show/Hide values
+- `properties.json` - per-script (T1-T4) Show/Hide values
 - `.apm/instructions/filter-rule.md` - style rules
 
 ## Compile

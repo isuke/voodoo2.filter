@@ -355,9 +355,9 @@ Show "Exceptional Weapon/Gear"
             Rarity Normal
             SetTextColor Var("Normal Item Color")
 #
-# Jewelry/Belt(Amulet/Ring/Belt)
+# Accessory
 #
-Unset "Jewelry/Belts"
+Unset "Accessory"
     Class Var("Accessories")
     SetBorderColor Var("Jewelry Color")
 
@@ -383,7 +383,10 @@ Unset "Jewelry/Belts"
                     UnidentifiedItemTier >= 2
                 Show "Has Quality"
                     Quality > 0
-                Show "Leveling"
+                Show "Leveling Jewelry"
+                    Class == "Amulets" "Rings"
+                    AreaLevel < 65
+                Prop("Rare Equipment Activity") "Leveling"
                     AreaLevel < 65
             Mixin "Unidentified Item Tier"
                 Show "Tier 4"
@@ -505,7 +508,7 @@ Unset "Weapon/Gear"
                     Quality > 0
                 Show "Has Sockets"
                     Sockets > 0
-                Show "Leveling"
+                Prop("Rare Equipment Activity") "Leveling"
                     AreaLevel < 65
             Mixin "Unidentified Item Tier"
                 Show "Tier 4"

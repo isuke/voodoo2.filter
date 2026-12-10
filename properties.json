@@ -1,9 +1,35 @@
 {
-  "scriptNames": ["T1", "T2", "T3"],
-  "propNames": ["Normal Equipment Activity", "Magic Equipment Activity"],
+  "scriptNames": [
+    "T1",
+    "T2",
+    "T3",
+    "T4"
+  ],
+  "propNames": [
+    "Normal Equipment Activity",
+    "Magic Equipment Activity",
+    "Rare Equipment Activity"
+  ],
   "values": [
-    ["Show", "Show"],
-    ["Hide", "Show"],
-    ["Hide", "Hide"]
+    [
+      "Show",
+      "Show",
+      "Show"
+    ],
+    [
+      "Hide",
+      "Show",
+      "Show"
+    ],
+    [
+      "Hide",
+      "Hide",
+      "Show"
+    ],
+    [
+      "Hide",
+      "Hide",
+      "Hide"
+    ]
   ]
 }
