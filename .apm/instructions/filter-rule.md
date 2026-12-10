@@ -204,7 +204,9 @@ Rare は Base Tier ごとに見た目を上書きする。Base Tier は NeverSin
 | Decent    | Jewellery T3・T4 / Gear T3・T4         | デフォルト（上書きしない） | なし           | なし          |
 | それ以外  | —                                      | デフォルト（上書きしない） | なし           | なし          |
 
-エンドゲーム(AreaLevel 65 以上)では、Base Tier「それ以外」の Rare と、Magic・Normal を `Hide` にする。
+Decent は現在コメントアウトしていて使っていない。そのため Decent のベースもエンドゲームでは「それ以外」と同じく `Hide` になる。
+
+エンドゲーム(AreaLevel 65 以上)では、Base Tier「それ以外」(現在は Decent も含む)の Rare と、Magic・Normal を `Hide` にする。
 ただし次のいずれかに当てはまるものは表示する。
 
 - Unidentified Item Tier が 2 以上(Rare・Magic)
