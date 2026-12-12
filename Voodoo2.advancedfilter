@@ -272,39 +272,39 @@ Show "Unique"
             PlayEffect Brown
 
     Mixin "Corrupted"
-        Show "Corrupted"
+        Unset "Corrupted"
             Corrupted True
             SetBorderColor Var("Corrupted Color")
-        Show "Mirrored"
+        Unset "Mirrored"
             Mirrored True
             SetBorderColor Var("Corrupted Color")
     Mixin "Enchanted"
-        Show "Enchanted"
+        Unset "Enchanted"
             AnyEnchantment True
             SetBorderColor Var("Enchanted Color")
     Mixin "Exceptional"
-        Show "Twice Corrupted"
+        Unset "Twice Corrupted"
             TwiceCorrupted True
             SetFontSize 45
             SetBackgroundColor Var("Sublime BG Color")
             MinimapIcon Large Brown UpsideDownHouse
             PlayEffect Brown
             PlayAlertSoundPositional 1 300
-        Show "Vaal Unique Mod"
+        Unset "Vaal Unique Mod"
             HasVaalUniqueMod True
             SetFontSize 45
             SetBackgroundColor Var("Sublime BG Color")
             MinimapIcon Large Brown UpsideDownHouse
             PlayEffect Brown
             PlayAlertSoundPositional 1 300
-        Show "Over Quality"
+        Unset "Over Quality"
             Quality >= 21
             SetFontSize 45
             SetBackgroundColor Var("Sublime BG Color")
             MinimapIcon Large Brown UpsideDownHouse
             PlayEffect Brown
             PlayAlertSoundPositional 1 300
-        Show "Over Sockets Large"
+        Unset "Over Sockets Large"
             Sockets >= 3
             Class == "Body Armours" "Bows" "Crossbows" "Quarterstaves" "Staves" "Talismans" "Two Hand Maces"
             SetFontSize 45
@@ -312,7 +312,7 @@ Show "Unique"
             MinimapIcon Large Brown UpsideDownHouse
             PlayEffect Brown
             PlayAlertSoundPositional 1 300
-        Show "Over Sockets Small"
+        Unset "Over Sockets Small"
             Sockets >= 2
             Class == "Boots" "Bucklers" "Foci" "Gloves" "Helmets" "One Hand Maces" "Sceptres" "Crest Shields" "Targes" "Tower Shields" "Spears" "Wands"
             SetFontSize 45
@@ -345,13 +345,13 @@ Show "Exceptional Weapon/Gear"
             Sockets >= 2
             Class == "Boots" "Bucklers" "Foci" "Gloves" "Helmets" "One Hand Maces" "Sceptres" "Crest Shields" "Targes" "Tower Shields" "Spears" "Wands"
     Mixin "Rarity"
-        Show "Rare"
+        Unset "Rare"
             Rarity Rare
             SetTextColor Var("Rare Item Color")
-        Show "Magic"
+        Unset "Magic"
             Rarity Magic
             SetTextColor Var("Magic Item Color")
-        Show "Normal"
+        Unset "Normal"
             Rarity Normal
             SetTextColor Var("Normal Item Color")
 #
@@ -389,21 +389,21 @@ Unset "Accessory"
                 Prop("Rare Equipment Activity") "Leveling"
                     AreaLevel < 65
             Mixin "Unidentified Item Tier"
-                Show "Tier 4"
+                Unset "Tier 4"
                     UnidentifiedItemTier >= 4
                     SetFontSize 42
                     SetTextColor Var("Tier4 Color")
                     SetBorderColor Var("Tier4 Color")
                     MinimapIcon Large Red UpsideDownHouse
                     PlayEffect Red
-                Show "Tier 3"
+                Unset "Tier 3"
                     UnidentifiedItemTier = 3
                     SetFontSize 40
                     SetTextColor Var("Tier3 Color")
                     SetBorderColor Var("Tier3 Color")
                     MinimapIcon Medium Yellow UpsideDownHouse
                     PlayEffect Yellow
-                Show "Tier 2"
+                Unset "Tier 2"
                     UnidentifiedItemTier = 2
                     MinimapIcon Small White UpsideDownHouse
                     PlayEffect White Temp
@@ -423,21 +423,21 @@ Unset "Accessory"
                 Prop("Magic Equipment Activity") "Leveling"
                     AreaLevel < 65
             Mixin "Unidentified Item Tier"
-                Show "Tier 4"
+                Unset "Tier 4"
                     UnidentifiedItemTier >= 4
                     SetFontSize 42
                     SetTextColor Var("Tier4 Color")
                     SetBorderColor Var("Tier4 Color")
                     MinimapIcon Large Red UpsideDownHouse
                     PlayEffect Red
-                Show "Tier 3"
+                Unset "Tier 3"
                     UnidentifiedItemTier = 3
                     SetFontSize 40
                     SetTextColor Var("Tier3 Color")
                     SetBorderColor Var("Tier3 Color")
                     MinimapIcon Medium Yellow UpsideDownHouse
                     PlayEffect Yellow
-                Show "Tier 2"
+                Unset "Tier 2"
                     UnidentifiedItemTier = 2
                     MinimapIcon Small White UpsideDownHouse
                     PlayEffect White Temp
@@ -455,27 +455,27 @@ Unset "Accessory"
                 Prop("Normal Equipment Activity") "Leveling"
                     AreaLevel < 65
     Mixin "ItemLevel"
-        Show "High ItemLevel"
+        Unset "High ItemLevel"
             ItemLevel >= 82
             SetBackgroundColor Var("High ItemLevel BG Color")
-        Show "Middle ItemLevel"
+        Unset "Middle ItemLevel"
             ItemLevel >= 75
             ItemLevel <= 81
             SetBackgroundColor Var("Middle ItemLevel BG Color")
     Mixin "Quality"
-        Show "Has Quality"
+        Unset "Has Quality"
             Quality > 0
             SetTextColor Var("Has Quality Accessory Color")
             SetBorderColor Var("Has Quality Accessory Color")
             SetBackgroundColor Var("Lofty BG Color")
     Mixin "Special State"
-        Show "Enchanted"
+        Unset "Enchanted"
             AnyEnchantment True
             SetBorderColor Var("Enchanted Color")
-        Show "Corrupted"
+        Unset "Corrupted"
             Corrupted True
             SetBorderColor Var("Corrupted Color")
-        Show "Mirrored"
+        Unset "Mirrored"
             Mirrored True
             SetBorderColor Var("Corrupted Color")
 #
@@ -511,21 +511,21 @@ Unset "Weapon/Gear"
                 Prop("Rare Equipment Activity") "Leveling"
                     AreaLevel < 65
             Mixin "Unidentified Item Tier"
-                Show "Tier 4"
+                Unset "Tier 4"
                     UnidentifiedItemTier >= 4
                     SetFontSize 42
                     SetTextColor Var("Tier4 Color")
                     SetBorderColor Var("Tier4 Color")
                     MinimapIcon Large Red UpsideDownHouse
                     PlayEffect Red
-                Show "Tier 3"
+                Unset "Tier 3"
                     UnidentifiedItemTier = 3
                     SetFontSize 40
                     SetTextColor Var("Tier3 Color")
                     SetBorderColor Var("Tier3 Color")
                     MinimapIcon Medium Yellow UpsideDownHouse
                     PlayEffect Yellow
-                Show "Tier 2"
+                Unset "Tier 2"
                     UnidentifiedItemTier = 2
                     MinimapIcon Small White UpsideDownHouse
                     PlayEffect White Temp
@@ -544,21 +544,21 @@ Unset "Weapon/Gear"
                 Prop("Magic Equipment Activity") "Leveling"
                     AreaLevel < 65
             Mixin "Unidentified Item Tier"
-                Show "Tier 4"
+                Unset "Tier 4"
                     UnidentifiedItemTier >= 4
                     SetFontSize 42
                     SetTextColor Var("Tier4 Color")
                     SetBorderColor Var("Tier4 Color")
                     MinimapIcon Large Red UpsideDownHouse
                     PlayEffect Red
-                Show "Tier 3"
+                Unset "Tier 3"
                     UnidentifiedItemTier = 3
                     SetFontSize 40
                     SetTextColor Var("Tier3 Color")
                     SetBorderColor Var("Tier3 Color")
                     MinimapIcon Medium Yellow UpsideDownHouse
                     PlayEffect Yellow
-                Show "Tier 2"
+                Unset "Tier 2"
                     UnidentifiedItemTier = 2
                     MinimapIcon Small White UpsideDownHouse
                     PlayEffect White Temp
@@ -575,27 +575,27 @@ Unset "Weapon/Gear"
                 Prop("Normal Equipment Activity") "Leveling"
                     AreaLevel < 65
     Mixin "ItemLevel"
-        Show "High ItemLevel"
+        Unset "High ItemLevel"
             ItemLevel >= 82
             SetBackgroundColor Var("High ItemLevel BG Color")
-        Show "Middle ItemLevel"
+        Unset "Middle ItemLevel"
             ItemLevel >= 75
             ItemLevel <= 81
             SetBackgroundColor Var("Middle ItemLevel BG Color")
     Mixin "Border"
-        Show "Enchanted"
+        Unset "Enchanted"
             AnyEnchantment True
             SetBorderColor Var("Enchanted Color")
-        Show "Corrupted"
+        Unset "Corrupted"
             Corrupted True
             SetBorderColor Var("Corrupted Color")
-        Show "Mirrored"
+        Unset "Mirrored"
             Mirrored True
             SetBorderColor Var("Corrupted Color")
-        Show "Has Quality"
+        Unset "Has Quality"
             Quality > 0
             SetBorderColor Var("Salvage Color")
-        Show "Has Sockets"
+        Unset "Has Sockets"
             Sockets > 0
             SetBorderColor Var("Salvage Color")
 #
@@ -684,7 +684,7 @@ Show "Charm"
     SetBackgroundColor Var("Cheap BG Color") 200
 
     Mixin "BaseType"
-        Show "Golden Charm"
+        Unset "Golden Charm"
             BaseType "Golden Charm"
             SetFontSize 42
             SetBackgroundColor Var("Lofty BG Color")
@@ -715,7 +715,7 @@ Show "Jewel"
     PlayEffect Grey Temp
 
     Mixin "Corrupted"
-        Show "Corrupted"
+        Unset "Corrupted"
             Corrupted True
             SetBorderColor Var("Corrupted Color")
 ################################################################################
@@ -1256,7 +1256,7 @@ Show "Waystone"
             SetBorderColor Var("Waystone Upgrade Color")
 
     Mixin "Enchanted"
-        Show "Enchanted High"
+        Unset "Enchanted High"
             AnyEnchantment True
             WaystoneTier >= 14
             SetTextColor Var("Enchanted Color")
@@ -1266,7 +1266,7 @@ Show "Waystone"
             MinimapIcon Large White Hexagon
             PlayEffect White
             PlayAlertSoundPositional 1 300
-        Show "Enchanted"
+        Unset "Enchanted"
             AnyEnchantment True
             WaystoneTier <= 13
             SetTextColor Var("Enchanted Color")
@@ -1277,7 +1277,7 @@ Show "Waystone"
             PlayEffect White
             PlayAlertSoundPositional 6 300
     Mixin "Corrupted"
-        Show "Corrupted High"
+        Unset "Corrupted High"
             Corrupted True
             HasExplicitMod >= 7 "a" "o" "e" "u" "i" "y"
             WaystoneTier >= 14
@@ -1288,7 +1288,7 @@ Show "Waystone"
             MinimapIcon Large White Hexagon
             PlayEffect White
             PlayAlertSoundPositional 1 300
-        Show "Corrupted"
+        Unset "Corrupted"
             Corrupted True
             HasExplicitMod >= 7 "a" "o" "e" "u" "i" "y"
             WaystoneTier <= 13
