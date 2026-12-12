@@ -94,6 +94,7 @@ Rareness ごとに以下の見た目を設定する。
 | Breach                | `Var("Breach Color")`     | `Brown`                      | `Star`            |
 | Abyss                 | `Var("Abyss Color")`      | `Green`                      | `Star`            |
 | Aldur                 | `Var("Aldur Color")`      | `Pink`                       | `Star`            |
+| Forgemark             | `Var("Forgemark Color")`  | `Orange`                     | `Star`            |
 | Waystone              | `Var("Waystone Color")`   | `White`                      | `Hexagon`         |
 | Trial of the Sekhemas | `Var("Trial Color")`      | `Brown`                      | `Cross`           |
 | The Trial of Chaos    | `Var("Trial Color")`      | `Brown`                      | `Cross`           |

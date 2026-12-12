@@ -1162,6 +1162,18 @@ Show "Alloy"
             SetBackgroundColor Var("Cheap BG Color") 200
 
 ################################################################################
+# Conquerors of Wraeclast                                                      #
+################################################################################
+Show "Forgemark"
+    BaseType == "Bloodvial of Eldra" "Bloodvial of Komaki" "Bloodvial of Rithva" "Crimson Iron" "Scarlet Hide" "Vermillion Gold"
+    SetTextColor Var("Forgemark Color")
+    SetBorderColor Var("Forgemark Color")
+    SetFontSize 38
+    SetBackgroundColor Var("Precious BG Color")
+    MinimapIcon Small Orange Star
+    PlayEffect Orange
+
+################################################################################
 # Waystone                                                                     #
 ################################################################################
 Show "Waystone"
@@ -1299,6 +1311,7 @@ Show "Waystone"
             MinimapIcon Medium White Hexagon
             PlayEffect White
             PlayAlertSoundPositional 6 300
+
 ################################################################################
 # Trial of the Sekhemas                                                        #
 ################################################################################
