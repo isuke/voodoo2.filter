@@ -613,10 +613,10 @@ Show "Quality Flask"
     Quality > 0
     SetTextColor Var("Flask Color")
     SetBorderColor Var("Flask Color")
-    SetFontSize 36
-    SetBackgroundColor Var("Trivial BG Color") 240
+    SetFontSize 38
+    SetBackgroundColor Var("Precious BG Color")
     MinimapIcon Small Blue Raindrop
-    PlayEffect Blue Temp
+    PlayEffect Blue
 
 Unset "Flask"
     Class "Flask"
@@ -683,6 +683,13 @@ Show "Charm"
     SetFontSize 32
     SetBackgroundColor Var("Cheap BG Color") 200
 
+    Mixin "Quality"
+        Unset "Has Quality"
+            Quality > 0
+            SetFontSize 38
+            SetBackgroundColor Var("Precious BG Color")
+            MinimapIcon Small Brown Raindrop
+            PlayEffect Brown
     Mixin "BaseType"
         Unset "Golden Charm"
             BaseType "Golden Charm"
