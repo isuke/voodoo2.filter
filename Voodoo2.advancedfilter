@@ -1017,6 +1017,15 @@ Show "Verisium"
 ################################################################################
 # Breach                                                                       #
 ################################################################################
+Show "Wombgift"
+    BaseType == "Banded Wombgift" "Lavish Wombgift" "Ornate Wombgift" "Revelatory Wombgift" "Signet Wombgift"
+    SetTextColor Var("Breach Color")
+    SetBorderColor Var("Breach Color")
+    SetFontSize 38
+    SetBackgroundColor Var("Precious BG Color")
+    MinimapIcon Small Brown Star
+    PlayEffect Brown
+
 Show "Breachstone"
     BaseType == "Breachstone"
     SetTextColor Var("Breach Color")
