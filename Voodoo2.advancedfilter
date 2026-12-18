@@ -1172,7 +1172,7 @@ Show "Alloy"
 # Conquerors of Wraeclast                                                      #
 ################################################################################
 Show "Forgemark"
-    BaseType == "Bloodvial of Eldra" "Bloodvial of Komaki" "Bloodvial of Rithva" "Crimson Iron" "Scarlet Hide" "Vermillion Gold"
+    BaseType == "Bloodvial of Eldra" "Bloodvial of Komaki" "Bloodvial of Rithva" "Crimson Iron" "Scarlet Hide" "Vermilion Gold"
     SetTextColor Var("Forgemark Color")
     SetBorderColor Var("Forgemark Color")
     SetFontSize 38
