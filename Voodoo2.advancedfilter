@@ -1180,8 +1180,17 @@ Show "Alloy"
 ################################################################################
 # Conquerors of Wraeclast                                                      #
 ################################################################################
-Show "Forgemark"
-    BaseType == "Bloodvial of Eldra" "Bloodvial of Komaki" "Bloodvial of Rithva" "Crimson Iron" "Scarlet Hide" "Vermilion Gold"
+Show "Bloodcurrency"
+    BaseType == "Sanguar Oil" "Sanguar Resin" "Sanguar Thread" "Crimson Iron" "Scarlet Hide" "Vermilion Gold" "Auric Gold" "Incurable Hide" "Raw Bloodstone" "Sanguine Iron" "Eternal Gold" "Sovereign Iron" "Undying Hide"
+    SetTextColor Var("Forgemark Color")
+    SetBorderColor Var("Forgemark Color")
+    SetFontSize 38
+    SetBackgroundColor Var("Precious BG Color")
+    MinimapIcon Small Orange Star
+    PlayEffect Orange
+
+Show "Bloodvial"
+    BaseType == "Bloodvial of Eldra" "Bloodvial of Komaki" "Bloodvial of Rithva" "Bloodvial of Sevira"
     SetTextColor Var("Forgemark Color")
     SetBorderColor Var("Forgemark Color")
     SetFontSize 38
